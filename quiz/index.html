@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Builder or Licensed Pro? A two-minute quiz | Kenneth Dick Books</title>
+<meta name="description" content="Twelve quick questions on risk, structure and drive. Find out whether you lean toward building a business or earning as a licensed professional. Nothing is stored.">
+<link rel="icon" href="../brand/logo-512.jpg">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<nav class="nav" aria-label="Site">
+  <a class="brand" href="../">Kenneth Dick Books</a>
+  <a href="../teenage-professional/">The Teenage Professional</a>
+  <a href="./" aria-current="page">The quiz</a>
+  <a href="../eloi-factor/">The Eloi Factor</a>
+  <a href="../#kids">For kids</a>
+</nav>
+<main>
+  <section id="intro">
+    <p class="eyebrow">A two-minute quiz</p>
+    <h1>Builder or Licensed Pro?</h1>
+    <p class="lede">There are two honest ways to work for yourself. You can build something new, which takes more risk and more effort and may not pay off. Or you can earn a license and follow a method that already works, which is steadier and more structured. Which one suits a person has less to do with talent than with temperament.</p>
+    <div class="card">
+      <h3>How it works</h3>
+      <ul>
+        <li>Twelve statements. Say how much each one sounds like you.</li>
+        <li>Answer as you are, not as you'd like to be. There are no right answers.</li>
+        <li>Parents: take it yourself, then sit with your teen while they take it. Comparing the two results is the best part.</li>
+      </ul>
+      <p class="small">Your answers never leave this page. Nothing is sent, saved or tracked, and the result disappears when you close the tab.</p>
+      <button class="btn" id="start" type="button">Start the quiz</button>
+    </div>
+  </section>
+
+  <section id="quiz" class="quiz-shell" hidden>
+    <div class="progress" aria-hidden="true"><span id="bar"></span></div>
+    <p class="q-count" id="q-count" aria-live="polite"></p>
+    <fieldset class="q">
+      <legend id="q-legend" tabindex="-1"></legend>
+      <div class="scale" id="q-scale"></div>
+    </fieldset>
+    <div class="quiz-nav">
+      <button class="btn ghost" id="back" type="button">Back</button>
+      <button class="btn" id="next" type="button">Next</button>
+    </div>
+  </section>
+
+  <section id="result" hidden>
+    <p class="eyebrow">Your result</p>
+    <h1 class="result-type" id="r-type" tabindex="-1"></h1>
+    <p class="lede" id="r-line"></p>
+    <div class="spectrum">
+      <div class="track" role="img" aria-label="Your position between Licensed Pro and Builder"><span class="mid"></span><span class="dot" id="r-dot"></span></div>
+      <div class="poles"><span>Licensed Pro<br>lower risk, a set method</span><span>Builder<br>higher risk, your own method</span></div>
+    </div>
+    <p class="small" id="r-pos"></p>
+    <p id="r-body"></p>
+
+    <h2>What your answers say</h2>
+    <p class="small">Each line shows where you landed between two ways of working. Neither end is better. The middle mark is the halfway point.</p>
+    <div id="r-traits"></div>
+
+    <h2>The one that matters on both paths</h2>
+    <div class="trait">
+      <h3>Follow-through</h3>
+      <p class="val" id="g-val"></p>
+      <div class="meter" id="g-meter" role="img"><span id="g-fill"></span></div>
+      <p class="read" id="g-read"></p>
+    </div>
+
+    <h2>What to do with this</h2>
+    <div class="grid2">
+      <div class="card"><h3>If the licensed path appeals</h3><p><em>The Teenage Professional</em> walks through real state-licensed careers open at eighteen and how to earn a first income from them.</p><a class="btn" href="../teenage-professional/">Read the guide</a></div>
+      <div class="card"><h3>If building appeals</h3><p>Start small enough to finish. Make one thing, sell it to one person, and write down what you learned. Then read the guide anyway: a license can pay for the next attempt.</p><a class="btn ghost" href="../teenage-professional/#two-roads">Compare the two roads</a></div>
+    </div>
+    <div class="btn-row"><button class="btn ghost" id="again" type="button">Take it again</button></div>
+
+    <h2>Stay in touch</h2>
+    <p>Leave your name and email if you'd like to hear when there is something new. This is optional and separate from the quiz: your answers are not attached to it.</p>
+    <form class="signup" novalidate>
+      <label>First name <input name="name" type="text" autocomplete="given-name" required></label>
+      <label>Email <input name="email" type="email" autocomplete="email" required></label>
+      <button class="btn" type="submit">Join the mailing list</button>
+      <p class="signup-msg" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <section id="about-quiz">
+    <h2>What this quiz is, and what it isn't</h2>
+    <p>It is a short reflection tool for education and entertainment. It is not a psychological test, a diagnosis or career advice, and this twelve-question version has not itself been validated. A result is a starting point for a conversation, nothing more.</p>
+    <p>The questions are original, but the things they ask about come from published research on who starts businesses and why:</p>
+    <ul>
+      <li><strong>Risk, inventiveness and initiative</strong> are the three parts of individual entrepreneurial orientation measured by Bolton and Lane (2012), which tracked with students' intention to start a business.</li>
+      <li><strong>Risk propensity</strong> as a general trait follows Zhang, Highhouse and Nye's General Risk Propensity Scale (2019). Stewart and Roth's meta-analysis (2001) found entrepreneurs scored higher on it than managers, a finding later researchers have disputed.</li>
+      <li><strong>Need for autonomy</strong>, along with need for achievement, self-belief and stress tolerance, was linked to starting and succeeding in business in Rauch and Frese's meta-analysis (2007).</li>
+      <li><strong>Preference for structure</strong> draws on Neuberg and Newsom's Personal Need for Structure scale (1993). Research tying it directly to career choice is thin, so treat that line of your result as the most tentative.</li>
+      <li><strong>Follow-through</strong> reflects conscientiousness, which Zhao and Seibert's meta-analysis (2006) found to be the largest personality difference between entrepreneurs and managers. We show it separately because both paths depend on it.</li>
+    </ul>
+    <p class="small">Across these studies the links between personality and career outcomes are real but moderate. Personality nudges; it does not decide.</p>
+    <details><summary>Sources</summary>
+      <ul class="small">
+        <li>Bolton, D. L., &amp; Lane, M. D. (2012). Individual entrepreneurial orientation: Development of a measurement instrument. <em>Education + Training, 54</em>(2/3), 219–233.</li>
+        <li>Neuberg, S. L., &amp; Newsom, J. T. (1993). Personal need for structure. <em>Journal of Personality and Social Psychology, 65</em>(1), 113–131.</li>
+        <li>Rauch, A., &amp; Frese, M. (2007). Let's put the person back into entrepreneurship research. <em>European Journal of Work and Organizational Psychology, 16</em>(4), 353–385.</li>
+        <li>Stewart, W. H., &amp; Roth, P. L. (2001). Risk propensity differences between entrepreneurs and managers. <em>Journal of Applied Psychology, 86</em>(1), 145–153.</li>
+        <li>Zhang, D. C., Highhouse, S., &amp; Nye, C. D. (2019). Development and validation of the General Risk Propensity Scale (GRiPS). <em>Journal of Behavioral Decision Making, 32</em>(2), 152–167.</li>
+        <li>Zhao, H., &amp; Seibert, S. E. (2006). The Big Five personality dimensions and entrepreneurial status. <em>Journal of Applied Psychology, 91</em>(2), 259–271.</li>
+      </ul>
+    </details>
+  </section>
+</main>
+<footer>&copy; Kenneth Dick Books. For education and entertainment. No cookies, no tracking, nothing stored.</footer>
+<script src="../assets/site.js"></script>
+<script src="../assets/quiz.js"></script>
+</body>
+</html>

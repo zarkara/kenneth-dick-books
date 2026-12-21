@@ -1,0 +1,89 @@
+/* Shared styles for the grown-up pages of Kenneth Dick Books */
+:root {
+  --purple:#5a3fd6; --purple-ink:#3b2a9a; --orange:#f5a623; --green:#c5dc6b;
+  --ink:#1f1b2e; --muted:#5b5670; --paper:#fffdf7; --card:#ffffff; --line:#e4dfd2; --soft:#f4f1e8;
+  --track:#e4dfd2; --mark:#5a3fd6; --focus:#1f1b2e;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --ink:#f1eefb; --muted:#b7b1cc; --paper:#16131f; --card:#201c2c; --line:#373048; --soft:#1c1827;
+          --purple:#a996ff; --purple-ink:#c9bdff; --track:#373048; --mark:#a996ff; --focus:#ffffff; }
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; font-family:"Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; color:var(--ink); background:var(--paper); line-height:1.6; font-size:1.05rem; }
+a { color:var(--purple-ink); }
+a:focus-visible, button:focus-visible, input:focus-visible, label:focus-within { outline:3px solid var(--focus); outline-offset:2px; }
+.nav { display:flex; flex-wrap:wrap; align-items:center; gap:.25rem 1.25rem; padding:.9rem 1.25rem; border-bottom:1px solid var(--line); background:var(--card); }
+.nav .brand { font-weight:800; text-decoration:none; color:var(--ink); margin-right:auto; letter-spacing:.02em; }
+.nav a { text-decoration:none; font-weight:600; }
+.nav a[aria-current=page] { text-decoration:underline; text-underline-offset:.3em; }
+main { max-width:860px; margin:0 auto; padding:0 1.25rem 4rem; }
+h1, h2, h3 { font-family:Georgia, "Times New Roman", serif; line-height:1.2; }
+h1 { font-size:clamp(2rem,5vw,3rem); margin:2.5rem 0 .75rem; }
+h2 { font-size:clamp(1.4rem,3.2vw,1.9rem); margin:3rem 0 .75rem; }
+h3 { font-size:1.2rem; margin:1.5rem 0 .4rem; }
+.lede { font-size:1.2rem; color:var(--muted); max-width:44rem; }
+.eyebrow { text-transform:uppercase; letter-spacing:.12em; font-size:.8rem; font-weight:700; color:var(--purple-ink); margin:2.5rem 0 0; }
+.hero { display:grid; grid-template-columns:1fr; gap:1.5rem; align-items:center; }
+@media (min-width:720px) { .hero { grid-template-columns:1.5fr 1fr; } }
+.hero img { width:100%; max-width:300px; height:auto; border-radius:6px; box-shadow:0 12px 30px rgba(0,0,0,.22); justify-self:center; }
+.btn { display:inline-block; background:var(--orange); color:#1f1b2e; font-weight:700; text-decoration:none; padding:.7rem 1.3rem; border-radius:999px; border:0; font-size:1rem; cursor:pointer; font-family:inherit; }
+.btn:hover { filter:brightness(1.07); }
+.btn.ghost { background:transparent; color:var(--purple-ink); border:2px solid var(--purple); }
+.btn-row { display:flex; flex-wrap:wrap; gap:.75rem; margin:1.25rem 0; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:1.25rem 1.4rem; }
+.grid2 { display:grid; grid-template-columns:1fr; gap:1rem; }
+@media (min-width:680px) { .grid2 { grid-template-columns:1fr 1fr; } }
+.note { background:var(--soft); border-left:5px solid var(--green); padding:.9rem 1.1rem; border-radius:8px; }
+.small { font-size:.9rem; color:var(--muted); }
+table { width:100%; border-collapse:collapse; margin:1rem 0; background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+th, td { text-align:left; padding:.7rem .85rem; border-bottom:1px solid var(--line); vertical-align:top; }
+thead th { background:var(--soft); font-size:.95rem; }
+tbody th { font-weight:700; width:24%; }
+tr:last-child td, tr:last-child th { border-bottom:0; }
+.table-wrap { overflow-x:auto; }
+details { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:.8rem 1.1rem; margin:.6rem 0; }
+summary { font-weight:700; cursor:pointer; }
+ol.steps { counter-reset:s; list-style:none; padding:0; }
+ol.steps li { counter-increment:s; position:relative; padding:.2rem 0 1rem 3rem; }
+ol.steps li::before { content:counter(s); position:absolute; left:0; top:0; width:2.1rem; height:2.1rem; border-radius:50%; background:var(--purple); color:#fff; display:grid; place-items:center; font-weight:800; }
+@media (prefers-color-scheme: dark) { ol.steps li::before { color:#16131f; } }
+form.signup { display:grid; gap:.75rem; max-width:30rem; }
+form.signup label { font-weight:600; display:grid; gap:.3rem; }
+form.signup input { font:inherit; padding:.65rem .8rem; border-radius:10px; border:1.5px solid var(--line); background:var(--card); color:var(--ink); }
+.signup-msg { font-weight:600; }
+footer { border-top:1px solid var(--line); padding:1.5rem 1.25rem 2.5rem; text-align:center; font-size:.9rem; color:var(--muted); }
+
+/* Quiz */
+.quiz-shell { margin-top:1.5rem; }
+.progress { height:8px; background:var(--track); border-radius:999px; overflow:hidden; }
+.progress > span { display:block; height:100%; width:0; background:var(--mark); border-radius:999px; transition:width .25s ease; }
+.q-count { font-size:.9rem; color:var(--muted); margin:.6rem 0 0; }
+fieldset.q { border:0; padding:0; margin:1rem 0 0; }
+fieldset.q legend { font-family:Georgia, serif; font-size:clamp(1.3rem,3.4vw,1.7rem); line-height:1.3; padding:0; margin-bottom:1.1rem; }
+.scale { display:grid; gap:.55rem; }
+.scale label { display:flex; align-items:center; gap:.75rem; padding:.8rem 1rem; border:1.5px solid var(--line); border-radius:12px; background:var(--card); cursor:pointer; font-weight:600; }
+.scale label:hover { border-color:var(--purple); }
+.scale input { accent-color:var(--purple); width:1.15rem; height:1.15rem; }
+.scale label:has(input:checked) { border-color:var(--purple); box-shadow:inset 0 0 0 1px var(--purple); }
+.quiz-nav { display:flex; justify-content:space-between; margin-top:1.25rem; }
+.result-type { font-size:clamp(1.8rem,5vw,2.6rem); margin:.25rem 0 .5rem; }
+/* Result figures: one hue, values always printed as text beside the mark */
+.spectrum { margin:1.5rem 0 .5rem; }
+.track { position:relative; height:10px; background:var(--track); border-radius:999px; }
+.track .dot { position:absolute; top:50%; width:20px; height:20px; border-radius:50%; background:var(--mark); border:2px solid var(--card); transform:translate(-50%,-50%); }
+.track .mid { position:absolute; left:50%; top:-4px; bottom:-4px; width:2px; background:var(--muted); opacity:.5; }
+.poles { display:flex; justify-content:space-between; font-size:.9rem; color:var(--muted); margin-top:.5rem; gap:1rem; }
+.poles span:last-child { text-align:right; }
+.trait { padding:1rem 0; border-top:1px solid var(--line); }
+.trait h3 { margin:0 0 .15rem; font-family:inherit; font-size:1.05rem; }
+.trait .val { font-size:.9rem; color:var(--muted); margin:0 0 .7rem; }
+.trait p.read { margin:.7rem 0 0; }
+.meter { height:10px; background:var(--track); border-radius:999px; overflow:hidden; }
+.meter > span { display:block; height:100%; background:var(--mark); border-radius:0 4px 4px 0; }
+[hidden] { display:none !important; }
+
+/* Dark book page */
+body.eloi { --paper:#0f1115; --card:#181b22; --ink:#ebe9e4; --muted:#a3a7b2; --line:#2a2f3a; --soft:#161920; --purple-ink:#d8c9a3; --purple:#b99a5b; --focus:#ffffff; }
+body.eloi .btn { background:#d8c9a3; }
+body.eloi blockquote { border-left:3px solid #b99a5b; margin:1.5rem 0; padding:.2rem 0 .2rem 1.1rem; font-family:Georgia, serif; font-size:1.25rem; }
