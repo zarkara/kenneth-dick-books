@@ -8,6 +8,9 @@ Public home for the free coloring pages and official artwork that go with the bo
 | `characters/` | Character art: Miss Coin, Mrs. Spending, the Debt Dragon, coins |
 | `covers/` | Book covers and cover mockups |
 | `brand/` | Logo and wordmark |
+| `index.html` | Redirects the site's front door to `about/` |
+| `home/` | Hub page: video, coloring pages, books and links to every section |
+| `about/` | About Kenneth Dick |
 | `teenage-professional/` | Parent's guide to *The Teenage Professional* |
 | `quiz/` | "Builder or Licensed Pro?" quiz. Runs in the browser; nothing is stored |
 | `eloi-factor/` | Page for the novel *The Eloi Factor* |
