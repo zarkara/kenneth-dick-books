@@ -9,7 +9,7 @@ Public home for the free coloring pages and official artwork that go with the bo
 | `covers/` | Book covers and cover mockups |
 | `brand/` | Logo and wordmark |
 | `index.html` | Redirects the site's front door to `about/` |
-| `home/` | Hub page: video, coloring pages, books and links to every section |
+| `kids/` | For kids: Budgetland video, coloring pages, characters and books |
 | `about/` | About Kenneth Dick |
 | `teenage-professional/` | Parent's guide to *The Teenage Professional* |
 | `quiz/` | "Builder or Licensed Pro?" quiz. Runs in the browser; nothing is stored |
