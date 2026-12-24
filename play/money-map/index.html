@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Money Map | Budgetland Play</title><link rel="icon" href="../../brand/logo-512.jpg"><link rel="stylesheet" href="../../assets/play.css"></head>
+<body>
+<nav class="topbar" aria-label="Site"><a class="home" href="../"><img src="../../brand/logo-512.jpg" alt="">Budgetland Play</a><a href="../">All games</a><a href="../../kids/">Coloring pages</a></nav>
+<main>
+  <h1>The Money Map</h1>
+  <p class="sub">Mr. Ledger never loses a coin, and today you are his map-maker. Show where your money comes from and where it goes.</p>
+  <div class="panel" id="step1">
+    <h2 style="margin-top:0">1. Where does your money come from?</h2>
+    <p>Tap all the ones that are true for you.</p>
+    <div id="sources"></div>
+    <div class="row"><button class="btn" id="to2" type="button">Next</button></div>
+  </div>
+  <div class="panel" id="step2" hidden>
+    <h2 style="margin-top:0">2. What would you like your money to do?</h2>
+    <p>Pick up to four.</p>
+    <div id="wants"></div>
+    <div class="row"><button class="btn" id="to3" type="button">Make my map</button></div>
+  </div>
+  <div id="step3" hidden>
+    <p class="say" id="say" aria-live="polite">Ten coins are waiting on the left bank. Tap something on the right bank to send a coin across the river.</p>
+    <div class="map">
+      <div class="bank"><h3>Money comes in</h3><div id="in-list"></div><div class="coins" id="left" style="margin-top:.6rem"></div></div>
+      <div class="river" aria-hidden="true"></div>
+      <div class="bank"><h3>Money goes out</h3><div id="out-list"></div></div>
+    </div>
+    <div class="row"><button class="btn purple" id="done" type="button">I'm finished</button><button class="btn ghost" id="again" type="button">Start again</button></div>
+    <div class="panel" id="end" hidden><p class="big" id="end-big"></p><p id="end-more"></p></div>
+  </div>
+  <p class="grown"><strong>Grown-ups:</strong> the coins left on the left bank at the end go to Mr. Savings Jar. Play again tomorrow and see whether one more coin can stay behind. The pencil-and-paper version is in the Kids' Corner on Kenneth's website.</p>
+</main>
+<footer>&copy; Kenneth Dick Books</footer>
+<script>
+const $ = (s) => document.querySelector(s);
+const SOURCES = ['Allowance', 'Extra chores', 'Birthday money', 'A job I did', 'Selling something I made', 'Money I already saved'];
+const WANTS = ['A treat', 'A toy or game', 'A present for someone', 'Something for a hobby', 'A day out', 'Giving to a good cause'];
+const picked = { s: new Set(), w: new Set() }; let left = 10; const sent = {};
+function chips(el, list, set, max) {
+  el.replaceChildren(...list.map((t) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.textContent = t; b.setAttribute('aria-pressed', 'false');
+    b.onclick = () => { if (set.has(t)) set.delete(t); else if (!max || set.size < max) set.add(t); b.setAttribute('aria-pressed', String(set.has(t))); }; return b; }));
+}
+const coin = () => { const c = document.createElement('span'); c.className = 'coin small'; return c; };
+function drawMap() {
+  $('#in-list').replaceChildren(...[...picked.s].map((t) => { const d = document.createElement('div'); d.className = 'chip'; d.textContent = t; return d; }));
+  $('#left').replaceChildren(...Array.from({ length: left }, coin));
+  $('#out-list').replaceChildren(...[...picked.w].map((t) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.innerHTML = '<span class="n"></span>'; b.prepend(t); b.querySelector('.n').textContent = sent[t] ? sent[t] + (sent[t] === 1 ? ' coin' : ' coins') : '';
+    b.onclick = () => { if (!left) { $('#say').textContent = 'No coins left on the left bank! Tap "I\'m finished".'; return; } left--; sent[t] = (sent[t] || 0) + 1; $('#say').textContent = 'Splash! One coin crosses the river for: ' + t + '. ' + left + ' left.'; drawMap(); }; return b; }));
+}
+chips($('#sources'), SOURCES, picked.s); chips($('#wants'), WANTS, picked.w, 4);
+$('#to2').onclick = () => { if (!picked.s.size) { alert('Pick at least one!'); return; } $('#step1').hidden = true; $('#step2').hidden = false; };
+$('#to3').onclick = () => { if (!picked.w.size) { alert('Pick at least one!'); return; } $('#step2').hidden = true; $('#step3').hidden = false; drawMap(); };
+$('#done').onclick = () => { $('#end').hidden = false;
+  $('#end-big').textContent = left === 0 ? 'Every coin crossed the river.' : left + (left === 1 ? ' coin goes' : ' coins go') + ' clink into Mr. Savings Jar!';
+  $('#end-more').textContent = left === 0 ? 'Mr. Savings Jar got nothing this time. Could one coin stay behind tomorrow?' : left >= 5 ? 'He is delighted. That is a lot of saving! Was there anything you wanted but left out?' : 'He is delighted. Can you leave him one more coin tomorrow?'; };
+$('#again').onclick = () => location.reload();
+</script>
+</body></html>

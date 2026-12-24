@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tame the Debt Dragon | Budgetland Play</title><link rel="icon" href="../../brand/logo-512.jpg"><link rel="stylesheet" href="../../assets/play.css"></head>
+<body>
+<nav class="topbar" aria-label="Site"><a class="home" href="../"><img src="../../brand/logo-512.jpg" alt="">Budgetland Play</a><a href="../">All games</a><a href="../../kids/">Coloring pages</a></nav>
+<main>
+  <h1>Tame the Debt Dragon</h1>
+  <p class="sub">You want a scooter. It costs <strong>8 coins</strong>. You get <strong>3 coins</strong> every week. The Debt Dragon will lend you coins, but he grows every time you borrow.</p>
+  <div class="lair"><img id="dragon" src="../../characters/debt-dragon.png" alt="The Debt Dragon"></div>
+  <p class="say" id="say" aria-live="polite">The dragon is tiny and fast asleep. For now.</p>
+  <div class="stats">
+    <div class="stat">Week <b id="s-week">1</b></div>
+    <div class="stat">Your coins <b id="s-coins">3</b></div>
+    <div class="stat">You owe the dragon <b id="s-debt">0</b></div>
+    <div class="stat">Scooter <b id="s-toy">not yet</b></div>
+  </div>
+  <div class="row">
+    <button class="btn purple" id="borrow" type="button">Borrow a coin</button>
+    <button class="btn" id="pay" type="button">Pay a coin back</button>
+    <button class="btn" id="buy" type="button">Buy the scooter (8)</button>
+    <button class="btn ghost" id="next" type="button">Wait for next week</button>
+  </div>
+  <div class="panel" id="win" hidden><p class="big" id="win-big"></p><p id="win-more"></p></div>
+  <div class="row"><button class="btn ghost" id="again" type="button">Start again</button><a class="btn ghost" href="../three-jars/">Back to the jars</a></div>
+  <p class="grown"><strong>Grown-ups:</strong> every week that something is still owed, the dragon adds one more coin. That extra coin is interest. Play it twice: once borrowing straight away, once waiting and saving. Then ask which scooter cost more.</p>
+</main>
+<footer>&copy; Kenneth Dick Books. Artwork by Izzy Bean.</footer>
+<script>
+const $ = (s) => document.querySelector(s);
+let s; const fresh = () => ({ week: 1, coins: 3, debt: 0, toy: false, borrowed: 0, paid: 0 });
+function say(m) { $('#say').textContent = m; }
+function draw() {
+  $('#s-week').textContent = s.week; $('#s-coins').textContent = s.coins; $('#s-debt').textContent = s.debt; $('#s-toy').textContent = s.toy ? 'yours!' : 'not yet';
+  $('#dragon').style.transform = 'scale(' + Math.min(2.1, 0.5 + s.debt * 0.2) + ')';
+  $('#pay').disabled = !(s.debt > 0 && s.coins > 0); $('#buy').disabled = s.toy || s.coins < 8; $('#borrow').disabled = s.debt >= 10;
+  if (s.toy && s.debt === 0) {
+    const extra = s.paid - s.borrowed;
+    $('#win').hidden = false;
+    $('#win-big').textContent = 'You did it in ' + s.week + (s.week === 1 ? ' week!' : ' weeks!') + ' Scooter bought, dragon tamed.';
+    $('#win-more').textContent = s.borrowed === 0 ? 'You never borrowed a single coin, so the scooter cost exactly 8. The dragon slept the whole time.'
+      : 'The scooter cost 8 coins, but you also fed the dragon ' + extra + ' extra ' + (extra === 1 ? 'coin' : 'coins') + ' for borrowing. Could you do it with fewer?';
+  } else $('#win').hidden = true;
+}
+$('#borrow').onclick = () => { s.debt++; s.coins++; s.borrowed++; say(s.debt > 6 ? 'ROAR! He is enormous now.' : s.debt > 3 ? 'Rrrroar. The dragon stretches his wings.' : 'One eye opens. The dragon grows a little.'); draw(); };
+$('#pay').onclick = () => { s.debt--; s.coins--; s.paid++; say(s.debt === 0 ? 'Shhhh. He is tiny again and curls up to sleep.' : 'Shhh. The dragon shrinks a little.'); draw(); };
+$('#buy').onclick = () => { s.coins -= 8; s.toy = true; say(s.debt > 0 ? 'Wheee! The scooter is yours. But the dragon is still awake, and you still owe him.' : 'Wheee! The scooter is yours, and the dragon never woke up.'); draw(); };
+$('#next').onclick = () => { s.week++; s.coins += 3; if (s.debt > 0) { s.debt++; say('A new week: 3 coins for you. You still owed the dragon, so he grew by one more. Sneaky!'); } else say('A new week: 3 more coins. The dragon snores.'); draw(); };
+$('#again').onclick = () => { s = fresh(); say('The dragon is tiny and fast asleep. For now.'); draw(); };
+s = fresh(); draw();
+</script>
+</body></html>

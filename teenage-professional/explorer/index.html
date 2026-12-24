@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which licensed path fits? | The Teenage Professional</title>
+<meta name="description" content="Four quick choices to see which of the four licensed paths in The Teenage Professional might suit a teenager best. Nothing is stored.">
+<link rel="icon" href="../../brand/logo-512.jpg"><link rel="stylesheet" href="../../assets/site.css">
+<style>
+  .choice { display:grid; gap:.6rem; margin:.8rem 0 1.6rem; }
+  @media (min-width:640px) { .choice { grid-template-columns:1fr 1fr; } }
+  .choice button { text-align:left; font:inherit; font-weight:600; padding:.9rem 1rem; border-radius:12px; border:1.5px solid var(--line); background:var(--card); color:var(--ink); cursor:pointer; }
+  .choice button[aria-pressed=true] { border-color:var(--purple); box-shadow:inset 0 0 0 1px var(--purple); }
+  .rank { counter-reset:r; list-style:none; padding:0; }
+  .rank li { counter-increment:r; margin:.8rem 0; }
+  .rank h3::before { content:counter(r) ". "; color:var(--purple-ink); }
+  .fit { font-size:.9rem; color:var(--muted); margin:0 0 .5rem; }
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Site">
+  <a class="brand" href="../../">Kenneth Dick Books</a>
+  <a href="../../about/">About</a>
+  <a href="../">The Teenage Professional</a>
+  <a href="../../quiz/">The quiz</a>
+  <a href="../../eloi-factor/">The Eloi Factor</a>
+  <a href="../../kids/">For kids</a>
+</nav>
+<main>
+  <p class="eyebrow">A one-minute explorer</p>
+  <h1>Which licensed path fits?</h1>
+  <p class="lede"><em>The Teenage Professional</em> walks through four state-licensed careers a young person can start at eighteen. Make four choices and see which one to read about first.</p>
+  <div id="qs"></div>
+  <div class="btn-row"><button class="btn" id="go" type="button" disabled>Show my paths</button></div>
+  <section id="out" hidden>
+    <h2>Your order</h2>
+    <p class="small">Best fit first. This is a starting point for a conversation, not career advice. Nothing you chose was sent or saved.</p>
+    <ol class="rank" id="rank"></ol>
+    <div class="btn-row"><a class="btn" href="../">Read the parent's guide</a><a class="btn ghost" href="../../quiz/">Builder or Licensed Pro? quiz</a><button class="btn ghost" id="again" type="button">Start again</button></div>
+  </section>
+  <p class="small" style="margin-top:3rem">General information only. Licensing rules, minimum ages and fees differ by state. Always confirm the requirements with the state office that issues the license.</p>
+</main>
+<footer>&copy; Kenneth Dick Books. No cookies, no tracking, nothing stored.</footer>
+<script>
+const PATHS = {
+  notary:   { name: 'Notary', what: 'You witness signatures on important documents and confirm the signer is who they say they are.', suits: 'Careful people who like short, clear jobs and a quick start.', first: 'Look up your state\'s notary office (often the Secretary of State) and read its application steps.' },
+  agent:    { name: 'Insurance agent', what: 'You help people choose coverage that fits their situation.', suits: 'People who enjoy conversations, explaining things and building a list of clients over time.', first: 'Look up your state insurance department\'s licensing page to see which course and exam it requires.' },
+  adjuster: { name: 'Insurance adjuster', what: 'You work out what a claim is worth after something has gone wrong.', suits: 'Fair-minded problem solvers who like investigating and don\'t mind being out and about.', first: 'Check whether your state licenses adjusters, and what training it asks for.' },
+  fund:     { name: 'Professional fundraiser', what: 'You raise money for causes and organizations.', suits: 'Outgoing people who care about a cause and are comfortable asking.', first: 'Find out how your state registers paid fundraisers, then talk to a local charity about what they need.' },
+};
+const QS = [
+  ['I would rather…', [['spend my time talking with people', { agent: 2, fund: 2 }], ['work carefully through a task on my own', { notary: 2, adjuster: 1 }]]],
+  ['A good day at work is…', [['at a desk or a table, everything in order', { notary: 2, agent: 1 }], ['out somewhere different, figuring things out', { adjuster: 2, fund: 1 }]]],
+  ['I want to start with…', [['the quickest, simplest credential I can get', { notary: 3 }], ['something bigger that takes a course and an exam', { agent: 2, adjuster: 2 }]]],
+  ['What matters most to me is…', [['helping a cause I believe in', { fund: 3 }], ['being the person others trust to get the details right', { notary: 1, adjuster: 2, agent: 1 }]]],
+];
+const $ = (s) => document.querySelector(s); const picks = new Array(QS.length).fill(null);
+$('#qs').replaceChildren(...QS.map(([q, opts], i) => {
+  const w = document.createElement('div'); const h = document.createElement('h3'); h.textContent = q; h.id = 'q' + i;
+  const c = document.createElement('div'); c.className = 'choice'; c.setAttribute('role', 'group'); c.setAttribute('aria-labelledby', 'q' + i);
+  opts.forEach(([label], k) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = label; b.setAttribute('aria-pressed', 'false');
+    b.onclick = () => { picks[i] = k; [...c.children].forEach((x, n) => x.setAttribute('aria-pressed', String(n === k))); $('#go').disabled = picks.includes(null); }; c.append(b); });
+  w.append(h, c); return w;
+}));
+$('#go').onclick = () => {
+  const score = { notary: 0, agent: 0, adjuster: 0, fund: 0 };
+  picks.forEach((k, i) => { const add = QS[i][1][k][1]; for (const p in add) score[p] += add[p]; });
+  const order = Object.keys(score).sort((a, b) => score[b] - score[a]);
+  $('#rank').replaceChildren(...order.map((key, n) => { const P = PATHS[key]; const li = document.createElement('li'); li.className = 'card';
+    li.innerHTML = '<h3></h3><p class="fit"></p><p class="what"></p><p><strong>Suits:</strong> <span class="suits"></span></p><p><strong>First step:</strong> <span class="first"></span></p>';
+    li.querySelector('h3').append(P.name); li.querySelector('.fit').textContent = n === 0 ? 'Closest match to your choices' : n === 3 ? 'Least like your choices, still worth a look' : 'Also worth a look';
+    li.querySelector('.what').textContent = P.what; li.querySelector('.suits').textContent = P.suits; li.querySelector('.first').textContent = P.first; return li; }));
+  $('#out').hidden = false; $('#out').scrollIntoView({ behavior: 'smooth' });
+};
+$('#again').onclick = () => location.reload();
+</script>
+</body>
+</html>

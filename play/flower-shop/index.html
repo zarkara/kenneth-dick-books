@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flower Shop Boss | Budgetland Play</title><link rel="icon" href="../../brand/logo-512.jpg"><link rel="stylesheet" href="../../assets/play.css"></head>
+<body>
+<nav class="topbar" aria-label="Site"><a class="home" href="../"><img src="../../brand/logo-512.jpg" alt="">Budgetland Play</a><a href="../">All games</a><a href="../../kids/">Coloring pages</a></nav>
+<main>
+  <h1>Flower Shop Boss</h1>
+  <p class="sub">You run a paper flower shop for five days. Each flower costs you <strong>2 coins</strong> to make. You choose the price. A higher price means more coins for each flower, but fewer customers!</p>
+  <div class="panel">
+    <div class="row"><strong>Today's price:</strong>
+      <div class="price"><button class="round" id="down" type="button" aria-label="Lower the price">−</button><output id="price" aria-live="polite">5</output><button class="round" id="up" type="button" aria-label="Raise the price">+</button> coins</div>
+      <button class="btn" id="open" type="button">Open the shop!</button>
+    </div>
+    <p class="say" id="say" aria-live="polite">Your scissors and tape cost 6 coins to get started. Can you earn that back, and more?</p>
+  </div>
+  <div style="overflow-x:auto"><table class="days" aria-label="Your five days">
+    <thead><tr><th>Day</th><th>Price</th><th>Sold</th><th>Coins in</th><th>Cost</th><th>Profit</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table></div>
+  <div class="stats" style="margin-top:1rem"><div class="stat">Total profit <b id="total">0</b></div><div class="stat">Start-up cost <b>6</b></div><div class="stat">Break-even? <b id="be">not yet</b></div></div>
+  <div class="panel" id="end" hidden><p class="big" id="end-big"></p><p id="end-more"></p></div>
+  <div class="row"><button class="btn ghost" id="again" type="button">Play again</button><a class="btn ghost" href="../">All games</a></div>
+  <p class="grown"><strong>Grown-ups:</strong> the words to say out loud are cost, price, profit and break-even. The best price is not the highest one, and children usually find that out on day two or three. The paper-and-tape version of this activity is on Kenneth's website under "Open Your Own Flower Shop".</p>
+</main>
+<footer>&copy; Kenneth Dick Books</footer>
+<script>
+const $ = (s) => document.querySelector(s);
+let price = 5, day = 0, total = 0, best = 0;
+const sold = (p) => Math.max(0, 10 - p);          // fewer customers as the price rises
+function setPrice(p) { price = Math.min(10, Math.max(1, p)); $('#price').textContent = price; }
+$('#down').onclick = () => setPrice(price - 1); $('#up').onclick = () => setPrice(price + 1);
+$('#open').onclick = () => {
+  if (day >= 5) return; day++;
+  const n = sold(price), inc = n * price, cost = n * 2, profit = inc - cost; total += profit; best = Math.max(best, profit);
+  const tr = document.createElement('tr'); [day, price, n, inc, cost, profit].forEach((v) => { const td = document.createElement('td'); td.textContent = v; tr.append(td); }); $('#rows').append(tr);
+  $('#total').textContent = total; $('#be').textContent = total >= 6 ? 'yes!' : 'not yet';
+  $('#say').textContent = n === 0 ? 'Nobody came. ' + price + ' coins is too much for a paper flower!' : profit < 0 ? 'Oh no. You sold ' + n + ' but each one cost you more than you charged.' : profit === 0 ? 'You sold ' + n + ' flowers and made nothing. Your price only covered your cost.' : 'Ding! ' + n + ' customers. You took ' + inc + ' coins, spent ' + cost + ' making flowers, and kept ' + profit + '.';
+  if (day === 5) { $('#open').disabled = true; $('#end').hidden = false;
+    $('#end-big').textContent = total >= 6 ? 'Shop closed! You made ' + total + ' coins and paid back your 6-coin start-up. Clear profit: ' + (total - 6) + '.' : 'Shop closed! You made ' + total + ' coins, not quite enough to pay back your 6-coin start-up.';
+    $('#end-more').textContent = best >= 16 ? 'You found the best price in Budgetland. A true Flower Shop Boss!' : 'Your best day made ' + best + ' coins. There is a price that makes 16 in one day. Can you find it?'; }
+};
+$('#again').onclick = () => location.reload();
+</script>
+</body></html>

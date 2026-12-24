@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Three Jars | Budgetland Play</title><link rel="icon" href="../../brand/logo-512.jpg"><link rel="stylesheet" href="../../assets/play.css"></head>
+<body>
+<nav class="topbar" aria-label="Site"><a class="home" href="../"><img src="../../brand/logo-512.jpg" alt="">Budgetland Play</a><a href="../">All games</a><a href="../../kids/">Coloring pages</a></nav>
+<main>
+  <h1>The Three Jars</h1>
+  <p class="sub">You have ten coins. Tap a jar to drop one in. Where will they go?</p>
+  <div class="panel">
+    <div class="row"><strong>Coins in your hand:</strong> <span class="coins" id="hand" aria-live="polite"></span></div>
+    <div class="jars">
+      <button class="jar" data-j="save" type="button"><div class="glass" id="g-save"></div><div class="name">Save</div><div class="count" id="c-save">0</div></button>
+      <button class="jar" data-j="spend" type="button"><div class="glass" id="g-spend"></div><div class="name">Spend</div><div class="count" id="c-spend">0</div></button>
+      <button class="jar" data-j="share" type="button"><div class="glass" id="g-share"></div><div class="name">Share</div><div class="count" id="c-share">0</div></button>
+    </div>
+  </div>
+  <p class="say" id="say" aria-live="polite">Mr. Savings Jar is watching. No pressure.</p>
+  <div class="panel" id="goal" hidden>
+    <h2 style="margin-top:0">The scooter question</h2>
+    <p>A scooter costs <strong>12 coins</strong>. If you saved like this every week…</p>
+    <p class="big" id="weeks"></p>
+  </div>
+  <div class="row"><button class="btn" id="again" type="button">Start again</button><a class="btn ghost" href="../debt-dragon/">Next: the Debt Dragon</a></div>
+  <p class="grown"><strong>Grown-ups:</strong> there is no right split. Ask why each coin went where it did, then play again and try to reach the scooter one week sooner. This is the game from Kenneth's "Ten Dollar Showdown" school session.</p>
+</main>
+<footer>&copy; Kenneth Dick Books</footer>
+<script>
+const jars = { save: 0, spend: 0, share: 0 }; let hand = 10;
+const $ = (s) => document.querySelector(s);
+const coin = (small) => { const c = document.createElement('span'); c.className = 'coin' + (small ? ' small' : ''); return c; };
+function draw() {
+  $('#hand').replaceChildren(...Array.from({ length: hand }, () => coin()));
+  if (!hand) $('#hand').textContent = 'none left!';
+  for (const j in jars) { $('#c-' + j).textContent = jars[j]; }
+}
+function talk() {
+  const { save, spend, share } = jars;
+  if (hand > 0) { $('#say').textContent = hand === 9 ? 'Clink! Nine to go.' : hand <= 3 ? 'Nearly there. ' + hand + ' left.' : 'Clink! Keep going.'; return; }
+  let m;
+  if (save === 10) m = 'Mr. Savings Jar is SO full he can hardly move. But is there no room for a little fun, or a little sharing?';
+  else if (spend === 10) m = 'Mrs. Spending had a wonderful day! Mr. Savings Jar is very, very empty. What happens next week?';
+  else if (share === 10) m = 'The Giving Tree has never seen such kindness! Remember to keep a little for yourself too.';
+  else if (save === 0) m = 'Nothing saved this time. Mr. Savings Jar has gone a bit quiet.';
+  else if (share === 0) m = 'Some saved, some spent. The Giving Tree was hoping for just one coin.';
+  else if (spend === 0) m = 'Saving and sharing! Very wise. You are allowed a treat, you know.';
+  else m = 'A bit of everything! Mr. Savings Jar, Mrs. Spending and the Giving Tree are all smiling.';
+  $('#say').textContent = m;
+  $('#goal').hidden = false;
+  $('#weeks').textContent = save === 0 ? 'You would never get there. Not one coin saved!' : 'You would have it in ' + Math.ceil(12 / save) + (Math.ceil(12 / save) === 1 ? ' week.' : ' weeks.');
+}
+document.querySelectorAll('.jar').forEach((b) => b.addEventListener('click', () => {
+  if (!hand) return; hand--; jars[b.dataset.j]++; $('#g-' + b.dataset.j).append(coin(true)); draw(); talk();
+}));
+$('#again').addEventListener('click', () => { hand = 10; for (const j in jars) { jars[j] = 0; $('#g-' + j).replaceChildren(); } $('#goal').hidden = true; $('#say').textContent = 'Ten new coins. What will you change?'; draw(); });
+draw();
+</script>
+</body></html>

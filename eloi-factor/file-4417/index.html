@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>File 4417 | The Eloi Factor</title>
+<meta name="description" content="A record from the Civil Continuity Directorate, 2055. Some of it has been struck out. An interactive teaser for The Eloi Factor.">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="../../brand/logo-512.jpg"><link rel="stylesheet" href="../../assets/site.css">
+<style>
+  .file { font-family:"Courier New", ui-monospace, monospace; background:#14171d; border:1px solid #2a2f3a; border-radius:6px; padding:1.4rem 1.2rem; line-height:2; font-size:1rem; }
+  .file p { margin:.2rem 0 1rem; }
+  .stamp { letter-spacing:.2em; color:#b99a5b; font-size:.8rem; }
+  .r { font:inherit; color:transparent; background:#ebe9e4; border:0; border-radius:2px; padding:0 .35em; cursor:pointer; transition:background .5s, color .5s; }
+  .r:hover { background:#d8c9a3; }
+  .r[aria-pressed=true] { background:transparent; color:#d8c9a3; cursor:default; }
+  .hum { color:#a3a7b2; font-style:italic; min-height:1.6em; }
+  .after { opacity:0; transition:opacity 1.5s; }
+  .after.on { opacity:1; }
+</style>
+</head>
+<body class="eloi">
+<nav class="nav" aria-label="Site">
+  <a class="brand" href="../../">Kenneth Dick Books</a>
+  <a href="../">The Eloi Factor</a>
+  <a href="../../about/">About</a>
+</nav>
+<main>
+  <p class="eyebrow">Civil Continuity Directorate · 2055</p>
+  <h1>File 4417</h1>
+  <p class="lede">Parts of this record have been struck out. Select each one to restore it.</p>
+  <div class="file" id="file">
+    <p class="stamp">STATUS: CERTIFIED OUT · NEVER EXISTED</p>
+    <p>SUBJECT: a woman who <button class="r" type="button">cleaned gutters</button> on a building <button class="r" type="button">no one allocated to her</button>.</p>
+    <p>CERTIFYING ANALYST: Ellis Vance. Names struck from the record in eight years: <button class="r" type="button">1,900</button>. Nights of sleep lost: <button class="r" type="button">none</button>.</p>
+    <p>SIGNATURE: his own. A signature <button class="r" type="button">he has no memory of making</button>.</p>
+    <p>WHERE THE ERASED ARE TAKEN: down, gently, into <button class="r" type="button">the warm tunnels beneath the city</button>.</p>
+    <p>PROCEDURE: first <button class="r" type="button">a small mark behind the ear</button>. Then <button class="r" type="button">a cable at the neck</button>. Then <button class="r" type="button">one calm voice speaking through many mouths</button>.</p>
+    <p>NOTE: they are not taken. They are <button class="r" type="button">invited to stay</button>.</p>
+  </div>
+  <p class="hum" id="hum" aria-live="polite">10 passages struck out.</p>
+  <div class="after" id="after">
+    <blockquote>You will not know the exact moment the house started listening.</blockquote>
+    <p><em>The Eloi Factor</em> is a dystopian thriller about AI, surveillance and memory, and a prequel to H.G. Wells's <em>The Time Machine</em>.</p>
+    <div class="btn-row"><a class="btn" href="https://www.amazon.com/dp/B0HRSW4MNW" target="_blank" rel="noopener">Read it on Kindle</a><a class="btn ghost" href="../">About the novel</a></div>
+  </div>
+</main>
+<footer>&copy; Kenneth Dick Books. A work of fiction. No cookies, no tracking, nothing stored.</footer>
+<script>
+const rs = [...document.querySelectorAll('.r')]; let left = rs.length; const hum = document.getElementById('hum');
+const LINES = ['The hum in the walls gets a little louder.', 'Somewhere below, something turns to listen.', 'You should not be reading this.', 'The record is restoring itself.'];
+rs.forEach((b) => { b.setAttribute('aria-pressed', 'false'); b.setAttribute('aria-label', 'Struck-out passage. Select to restore.');
+  b.addEventListener('click', () => { if (b.getAttribute('aria-pressed') === 'true') return; b.setAttribute('aria-pressed', 'true'); b.removeAttribute('aria-label'); left--;
+    hum.textContent = left ? left + (left === 1 ? ' passage' : ' passages') + ' still struck out. ' + LINES[(rs.length - left) % LINES.length] : 'File 4417 restored. They know you have read it.';
+    if (!left) document.getElementById('after').classList.add('on'); }); });
+</script>
+</body>
+</html>

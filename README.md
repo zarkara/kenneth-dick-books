@@ -9,6 +9,7 @@ Public home for the free coloring pages and official artwork that go with the bo
 | `covers/` | Book covers and cover mockups |
 | `brand/` | Logo and wordmark |
 | `index.html` | Redirects the site's front door to `about/` |
+| `play/` | Budgetland Play: Three Jars, Debt Dragon, Money Map, Flower Shop Boss, Meet the Gang and the Explorer Certificate |
 | `kids/` | For kids: Budgetland video, coloring pages, characters and books |
 | `about/` | About Kenneth Dick |
 | `teenage-professional/` | Parent's guide to *The Teenage Professional* |
