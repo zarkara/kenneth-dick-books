@@ -1,0 +1,709 @@
+{
+ "games": [
+  {
+   "game": "Dragons Dare",
+   "players": [
+    "Maya (6)",
+    "Leo (8)",
+    "Priya (9)",
+    "Sam (10)"
+   ],
+   "log": [
+    "Turn 1: Maya aimed for 10, rolled 6,2,3: stopped and banked 11 (said: \"Okay! I'm gonna roll and roll till I get ten. Sleep, dragon, sleep!\"); Leo aimed for 15, rolled 1: DRAGON WOKE, lost the pile (said: \"I'm going big this turn! Watch me beat you all!\"); Priya aimed for 8, rolled 4,2,6: stopped and banked 12 (said: \"Okay, I'll go for eight coins, then I'm stopping. Dragons are scary!\"); Sam aimed for 12, rolled 1: DRAGON WOKE, lost the pile (said: \"Okay, I'm going for twelve. Nobody else can beat me if I stop there.\"). Jars now: Maya 11, Leo 0, Priya 12, Sam 0.",
+    "Turn 2: Maya aimed for 14, rolled 3,3,4,6: stopped and banked 16 (said: \"I'm gonna roll till I get fourteen! Sleep, dragon, sleep!\"); Leo aimed for 18, rolled 5,5,2,1: DRAGON WOKE, lost the pile (said: \"I'm going for eighteen! Watch me win, Priya!\"); Priya aimed for 10, rolled 3,1: DRAGON WOKE, lost the pile (said: \"Okay, ten coins and then I'm stopping. Dragon, stay asleep!\"); Sam aimed for 14, rolled 6,4,6: stopped and banked 16 (said: \"Okay, this time I'm getting fourteen. Priya's got twelve, so I have to pass her!\"). Jars now: Maya 27, Leo 0, Priya 12, Sam 16."
+   ],
+   "final": "Maya 27, Leo 0, Priya 12, Sam 16",
+   "avg_fun_during_play": 3.9,
+   "reviews": [
+    {
+     "player": "Maya",
+     "fun": 5,
+     "understood": 4,
+     "fair": 5,
+     "upset": 1,
+     "again": true,
+     "best_moment": "I rolled a six and the dragon stayed asleep and I got twenty-seven and I WON!",
+     "worst_moment": "Waiting for everybody else to roll took so long, and Leo looked sad with zero.",
+     "confusing": "Why we stopped when I already had lots. And counting past ten is hard on my fingers.",
+     "trick": "I just kept rolling till I got a big number and the dragon never got me. Leo always gets the dragon!",
+     "change": "I want it longer with more turns, and I want to roar when the dragon wakes up."
+    },
+    {
+     "player": "Leo",
+     "fun": 2,
+     "understood": 5,
+     "fair": 2,
+     "upset": 5,
+     "again": true,
+     "best_moment": "When I rolled two fives in a row and had twelve coins and was about to catch everybody.",
+     "worst_moment": "I got a 1 on my very first roll and then lost twelve coins and ended with zero. Zero!",
+     "confusing": "Nothing, I get it. But why did Maya win at 27 when it only goes to 20?",
+     "trick": "Maya just stops early every time like a baby and it works. That's boring but she won.",
+     "change": "The game was too short! Only two turns. I need more turns to catch up, and the dragon shouldn't take everything."
+    },
+    {
+     "player": "Priya",
+     "fun": 3,
+     "understood": 5,
+     "fair": 2,
+     "upset": 3,
+     "again": true,
+     "best_moment": "When I rolled 4, 2, 6 and banked twelve and was winning after the first turn.",
+     "worst_moment": "Rolling a 1 on my second roll when I was being careful, and Maya just kept getting lucky.",
+     "confusing": "Why Maya got 27 when it said first to 20 wins. And it ended so fast.",
+     "trick": "None really. Being careful didn't even help, it was mostly just luck who rolled a 1.",
+     "change": "Make it longer, and let you keep half your pile if the dragon wakes, so it's not all luck."
+    },
+    {
+     "player": "Sam",
+     "fun": 3,
+     "understood": 5,
+     "fair": 2,
+     "upset": 3,
+     "again": true,
+     "best_moment": "Rolling 6, 4, 6 and banking sixteen in one go, passing Priya.",
+     "worst_moment": "Rolling a 1 on my very first roll and getting nothing before I even did anything.",
+     "confusing": "Nothing, but why did Maya get to 27 when the game says 20 wins?",
+     "trick": "Going last is best because you know exactly what number you need. Also it's mostly luck, two turns isn't enough to catch up.",
+     "change": "Make it go to 50 so one unlucky 1 doesn't wreck you and planning actually matters."
+    }
+   ]
+  },
+  {
+   "game": "Wait for It",
+   "players": [
+    "Maya (6)",
+    "Leo (8)",
+    "Priya (9)",
+    "Sam (10)"
+   ],
+   "log": [
+    "Round 1: planted Maya 2 (\"I'm planting both! My garden's gonna grow big, you'll see!\"), Leo 2 (\"I'm planting both! Watch me win this whole thing, Maya.\"), Priya 1 (\"I'll plant one and keep one safe. Let's see what the weather does.\"), Sam 2 (\"Two in the garden! Those grow, so I get more coins later.\"). Weather die 5: sunshine, gardens give fruit. Now Maya jar 0 garden 2; Leo jar 0 garden 2; Priya jar 1 garden 1; Sam jar 0 garden 2.",
+    "Round 2: planted Maya 2 (\"Both in my garden again! It's gonna grow super big, you'll see!\"), Leo 2 (\"Both again! My garden's making me rich, and I'm beating you all!\"), Priya 1 (\"I'll plant just one again and keep one safe. Maya, if that storm comes, your garden's gonna be sad.\"), Sam 2 (\"Planting both! My garden's already big, so more seeds means more coins.\"). Weather die 5: sunshine, gardens give fruit. Now Maya jar 2 garden 4; Leo jar 2 garden 4; Priya jar 3 garden 2; Sam jar 2 garden 4.",
+    "Round 3: planted Maya 2 (\"Both again! My garden's the biggest, you'll see!\"), Leo 2 (\"Both in again! My garden's huge, and I'm beating you all!\"), Priya 2 (\"Okay, I'm planting both this time. I'm way behind, so I gotta catch up!\"), Sam 2 (\"Two again! My garden's growing, so I'm getting more coins.\"). Weather die 6: sunshine, gardens give fruit. Now Maya jar 6 garden 6; Leo jar 6 garden 6; Priya jar 5 garden 4; Sam jar 6 garden 6.",
+    "Round 4: planted Maya 2 (\"Both again! My garden's gonna be the biggest, I'm counting my fingers!\"), Leo 2 (\"Both in again! I'm gonna beat you all, Maya!\"), Priya 2 (\"Both in the garden this time! I'm catching up, so watch me go!\"), Sam 2 (\"Two in again. Math says the garden wins, obviously.\"). Weather die 2: sunshine, gardens give fruit. Now Maya jar 12 garden 8; Leo jar 12 garden 8; Priya jar 9 garden 6; Sam jar 12 garden 8.",
+    "Round 5: planted Maya 2 (\"Both again! My garden's getting huge, I'm counting on my fingers!\"), Leo 2 (\"Both in again! My garden's the biggest, so I'm winning for sure!\"), Priya 2 (\"Both in the garden! I'm behind, so I gotta catch up now.\"), Sam 2 (\"Two in the garden, obviously. Math says the garden wins, and I'm winning!\"). Weather die 4: sunshine, gardens give fruit. Now Maya jar 20 garden 10; Leo jar 20 garden 10; Priya jar 15 garden 8; Sam jar 20 garden 10.",
+    "Round 6: planted Maya 2 (\"Both again! My garden's the biggest, I'm counting my fingers, I'm winning!\"), Leo 2 (\"Both in! I'm gonna win this, Maya, just watch me!\"), Priya 0 (\"I'm keeping both in my jar. No storm gonna take my coins this time!\"), Sam 0 (\"Keeping both safe this time. Storms are scary, and the math says jar wins now.\"). Weather die 6: sunshine, gardens give fruit. Now Maya jar 30 garden 12; Leo jar 30 garden 12; Priya jar 25 garden 8; Sam jar 32 garden 10.",
+    "End: garden coins added. Totals: Maya 42, Leo 42, Priya 33, Sam 42."
+   ],
+   "final": "Maya 42, Leo 42, Priya 33, Sam 42",
+   "avg_fun_during_play": 3.6,
+   "reviews": [
+    {
+     "player": "Maya",
+     "fun": 4,
+     "understood": 3,
+     "fair": 3,
+     "upset": 2,
+     "again": true,
+     "best_moment": "When I got ten whole coins at once and my jar got super big!",
+     "worst_moment": "At the end Leo and Sam had the same as me, so I didn't win by myself.",
+     "confusing": "Why Sam kept his coins in the jar at the end and still got the same as me.",
+     "trick": "Just plant both every single time. Everybody did it and the storm never even came.",
+     "change": "I want to roll the weather die myself, and there should be a dragon, and no ties!"
+    },
+    {
+     "player": "Leo",
+     "fun": 3,
+     "understood": 4,
+     "fair": 2,
+     "upset": 3,
+     "again": true,
+     "best_moment": "When my garden got huge and I got ten coins in one go!",
+     "worst_moment": "Finding out I tied with Maya and Sam. A tie isn't winning, I wanted to beat them!",
+     "confusing": "Why Sam kept his coins at the end and still got 42 like me. That's weird.",
+     "trick": "Everybody just plants both every time, so we all get the same. And the storm never even came!",
+     "change": "No ties! Do a tiebreaker roll-off, or let me steal coins from someone's garden so there's one real winner."
+    },
+    {
+     "player": "Priya",
+     "fun": 2,
+     "understood": 4,
+     "fair": 2,
+     "upset": 4,
+     "again": false,
+     "best_moment": "When I planted both in round three and my jar started growing faster.",
+     "worst_moment": "Seeing everyone get 42 and me 33 just because I was careful at the start.",
+     "confusing": "I didn't get that planting in the last round still counts, so keeping them safe didn't help me.",
+     "trick": "Just plant both every single time. The storm never came, so being careful only made me lose. Boring.",
+     "change": "Make storms happen more, so greedy people who plant everything actually get punished sometimes."
+    },
+    {
+     "player": "Sam",
+     "fun": 3,
+     "understood": 5,
+     "fair": 4,
+     "upset": 2,
+     "again": false,
+     "best_moment": "Round six, when I kept both coins because planting last round gets you nothing extra. I figured that out!",
+     "worst_moment": "I did the smart thing at the end and still only tied Maya and Leo at 42. That's so annoying.",
+     "confusing": "Nothing, but why did my last-round trick not beat them? Garden coins count the same as jar coins, I guess.",
+     "trick": "Just plant two every single round. No storm came, so everyone did the same thing and tied. It's solved.",
+     "change": "Make storms happen more, or make the last round matter, so planting everything isn't always the answer."
+    }
+   ]
+  },
+  {
+   "game": "The Pond",
+   "players": [
+    "Maya (6)",
+    "Leo (8)",
+    "Priya (9)",
+    "Sam (10)"
+   ],
+   "log": [
+    "--- Game 1 (no talking) ---",
+    "Round 1: Maya asked 3 (\"I want the most fish! I'm taking three, one, two, three!\"), Leo asked 3 (\"I'm taking three! Watch me win this one!\"), Priya asked 3 (\"Three for me. I'm not sharing, sorry.\"), Sam asked 3 (\"I'm taking three. Sorry, pond, you're getting smaller.\"). Everyone takes their fish. The pond regrows to 0. Fish: Maya 3, Leo 3, Priya 3, Sam 3.",
+    "The pond is EMPTY. Game over.",
+    "--- Game 2 (talking allowed first) ---",
+    "Talk: Maya: \"Everybody take one fish, and I take three! Okay? Pleeease?\" Leo: \"Okay, nobody takes three this time. I'm still gonna be the winner though!\" Priya: \"Okay, but I'm not sharing my fish. Everybody take one so the pond lasts.\" Sam: \"Okay, everybody takes zero this time, then the pond grows back. Then I win.\"",
+    "Round 1: Maya asked 3 (\"Three for me! One, two, three! Okay? Pleeease?\"), Leo asked 3 (\"Okay, but I'm taking three anyway. Winners don't wait!\"), Priya asked 2 (\"Okay, deal. I'm taking two though, sorry Maya. Don't be mad.\"), Sam asked 3 (\"Okay, zero for everybody. Pond grows back. Hehe, I'm taking three.\"). Everyone takes their fish. The pond regrows to 2. Fish: Maya 3, Leo 3, Priya 2, Sam 3.",
+    "Round 2: Maya asked 3 (\"Three! I'm taking three, pleeease, I want the most fish!\"), Leo asked 2 (\"Two for me! Hehe, I'm winning this one, you'll see!\"), Priya asked 1 (\"Okay, I'm taking one. Everybody please take zero!\"), Sam asked 2 (\"Two for me! That empties the pond and I'm winning. Hehe.\"). They asked for 8 but only 2 were there, so NOBODY gets any. Fish: Maya 3, Leo 3, Priya 2, Sam 3.",
+    "Round 3: Maya asked 3 (\"Three! I'm taking three, pleeease, I want the most fish!\"), Leo asked 2 (\"Two for me! That empties the pond and I'm winning. Hehe!\"), Priya asked 2 (\"Two for me! That empties the pond, and I have the most now. Sorry, everybody!\"), Sam asked 2 (\"Two for me! Everybody else take zero, pleeease! Then I win.\"). They asked for 9 but only 2 were there, so NOBODY gets any. Fish: Maya 3, Leo 3, Priya 2, Sam 3.",
+    "Round 4: Maya asked 3 (\"Three! I want the most fish, pleeease!\"), Leo asked 2 (\"Two for me! That empties the pond and I win, hehe!\"), Priya asked 2 (\"Two for me! Everybody else take zero, pleeease! Then I win.\"), Sam asked 2 (\"Two for me! Everybody else take zero, pleeease! Last round, hehe.\"). They asked for 9 but only 2 were there, so NOBODY gets any. Fish: Maya 3, Leo 3, Priya 2, Sam 3."
+   ],
+   "final": "Maya 6, Leo 6, Priya 5, Sam 6",
+   "avg_fun_during_play": 3.5,
+   "reviews": [
+    {
+     "player": "Maya",
+     "fun": 3,
+     "understood": 2,
+     "fair": 2,
+     "upset": 4,
+     "again": false,
+     "best_moment": "When I got three fish right away, one, two, three!",
+     "worst_moment": "I kept saying three and got NO fish, again and again. It was boring and mean.",
+     "confusing": "Why did nobody get any fish? I asked nicely. And the first game stopped too fast.",
+     "trick": "Everybody says they'll take a little, then takes lots. Then the pond is stuck and nobody gets anything.",
+     "change": "More fish in the pond, and a dragon! And you still get one fish when you ask for too many."
+    },
+    {
+     "player": "Leo",
+     "fun": 3,
+     "understood": 3,
+     "fair": 2,
+     "upset": 4,
+     "again": true,
+     "best_moment": "When I grabbed three fish right away and nobody could stop me!",
+     "worst_moment": "When we kept getting zero fish over and over because Maya wouldn't stop saying three. So annoying!",
+     "confusing": "Why did the first game end so fast? And I didn't get why the pond only grew back to two.",
+     "trick": "Say you'll take a little, then take three anyway. But everybody did it, so nobody got anything.",
+     "change": "If you ask too much, only the greediest person gets nothing. And no ties, I want a real winner!"
+    },
+    {
+     "player": "Priya",
+     "fun": 2,
+     "understood": 4,
+     "fair": 2,
+     "upset": 4,
+     "again": false,
+     "best_moment": "In the first game when we all got three fish and it was a tie.",
+     "worst_moment": "I took two to be fair and everyone else took three, so I lost by one.",
+     "confusing": "Why the pond only grew back to 2, and why we kept playing when nobody could get any fish.",
+     "trick": "Just take three right away. Promising means nothing, everybody lied. Then everyone asks too much and nobody gets anything forever.",
+     "change": "If you break your promise you should lose a fish, so being greedy doesn't win."
+    },
+    {
+     "player": "Sam",
+     "fun": 2,
+     "understood": 4,
+     "fair": 3,
+     "upset": 3,
+     "again": false,
+     "best_moment": "When I said everybody take zero and then grabbed three, hehe.",
+     "worst_moment": "Three rounds in a row nobody got anything because everyone kept asking for two.",
+     "confusing": "I forgot the pond doubles after, so I didn't get that taking less first gets you way more later.",
+     "trick": "Everybody just grabs three right away and it's over. Also Maya asking three every time wrecks it for everyone.",
+     "change": "If you ask for too many, only the greediest person gets nothing, not everybody."
+    }
+   ],
+   "team_game1": 12,
+   "team_game2_4rounds": 11
+  },
+  {
+   "game": "Fair Slice (Maya v Leo)",
+   "players": [
+    "Maya (6)",
+    "Leo (8)"
+   ],
+   "log": [
+    "A1: Maya keeps 7, offers 3 (\"Ooh, I get seven shiny coins! You get three, okay?\"). Leo: NO DEAL, nobody gets anything (\"No way! Seven for you and three for me? Nope, no deal!\"). Score: Maya 0, Leo 0.",
+    "A2: Leo keeps 8, offers 2 (\"Eight for me, two for you! Deal or no deal, your choice!\"). Maya: DEAL (\"Eight for you, two for me? Okay, deal! Two shiny coins are mine!\"). Score: Maya 2, Leo 8.",
+    "A3: Maya keeps 9, offers 1 (\"Nine shiny coins for me, one for you! Deal or no deal?\"). Leo: NO DEAL, nobody gets anything (\"No way! Nine for you and one for me? That's not fair, no deal!\"). Score: Maya 2, Leo 8.",
+    "A4: Leo keeps 9, offers 1 (\"Nine for me, one for you! I'm winning, so deal or no deal?\"). Maya: DEAL (\"One shiny coin for me? Okay, deal!\"). Score: Maya 3, Leo 17.",
+    "B1: Maya makes piles of 9 and 1 (\"Pile one has nine shiny ones! Leo, pick the little one, okay?\"). Leo takes the pile of 9 (\"Yes! I'm taking the big pile, nine shiny coins! Told you I'm winning!\"). Score: Maya 4, Leo 26.",
+    "B2: Leo makes piles of 9 and 1 (\"Pile one has nine shiny ones! Maya, pick the little one, okay?\"). Maya takes the pile of 9 (\"Ooh, pile one! Nine shiny ones, that's mine! Give me those!\"). Score: Maya 13, Leo 27."
+   ],
+   "final": "Maya 13, Leo 27",
+   "avg_fun_during_play": 3.6,
+   "reviews": [
+    {
+     "player": "Maya",
+     "fun": 3,
+     "understood": 2,
+     "fair": 1,
+     "upset": 4,
+     "again": false,
+     "best_moment": "When I grabbed the big pile of nine shiny coins at the end!",
+     "worst_moment": "Leo said no deal and all my seven coins went back to the bank. I wanted to quit.",
+     "confusing": "Why did Leo take my big pile? I told him to pick the little one!",
+     "trick": "Leo just says no deal every time so I get nothing. That's mean and boring.",
+     "change": "Nobody can say no deal, and we roll dice. And there should be a dragon."
+    },
+    {
+     "player": "Leo",
+     "fun": 4,
+     "understood": 4,
+     "fair": 3,
+     "upset": 3,
+     "again": true,
+     "best_moment": "When I grabbed the big pile of nine and Maya only got one. I won 27 to 13!",
+     "worst_moment": "When Maya took my nine pile at the end. I thought she'd pick the little one like I said!",
+     "confusing": "Why would I make a big pile if she just takes it? I didn't get that until too late.",
+     "trick": "Maya always says deal, so I just keep nine every time. And saying no deal wrecks her turn.",
+     "change": "Play more rounds of the choosing one, so I can make the piles right and win by more."
+    }
+   ]
+  },
+  {
+   "game": "Fair Slice (Priya v Sam)",
+   "players": [
+    "Priya (9)",
+    "Sam (10)"
+   ],
+   "log": [
+    "A1: Priya keeps 7, offers 3 (\"I get seven, you get three. That's fair, right? Deal?\"). Sam: NO DEAL, nobody gets anything (\"Nope! Seven is way too many. Make it five and five, or no deal!\"). Score: Priya 0, Sam 0.",
+    "A2: Sam keeps 6, offers 4 (\"I get six, you get four. Deal? Or no deal, nobody gets anything!\"). Priya: DEAL (\"Fine, deal. But you were greedy, and I'm remembering that!\"). Score: Priya 4, Sam 6.",
+    "A3: Priya keeps 6, offers 4 (\"I get six, you get four. Deal? Okay, it's fair, I promise!\"). Sam: NO DEAL, nobody gets anything (\"Nope! Six is way too many. No deal, nobody gets anything!\"). Score: Priya 4, Sam 6.",
+    "A4: Sam keeps 6, offers 4 (\"Okay, last round! I keep six, you get four. Deal? It's fair, I promise!\"). Priya: NO DEAL, nobody gets anything (\"No deal! You're being greedy again, Sam. Nobody gets anything!\"). Score: Priya 4, Sam 6.",
+    "B1: Priya makes piles of 5 and 5 (\"Five and five! Pick one, Sam, and don't be greedy this time!\"). Sam takes the pile of 5 (\"Five and five, fine. I'm taking this one, and don't even try to swap!\"). Score: Priya 9, Sam 11.",
+    "B2: Sam makes piles of 5 and 5 (\"Five and five. Take one, Priya, I'm winning anyway!\"). Priya takes the pile of 5 (\"Okay, I'll take One. Both are five, but no swapping, Sam!\"). Score: Priya 14, Sam 16."
+   ],
+   "final": "Priya 14, Sam 16",
+   "avg_fun_during_play": 3.2,
+   "reviews": [
+    {
+     "player": "Priya",
+     "fun": 3,
+     "understood": 5,
+     "fair": 2,
+     "upset": 3,
+     "again": true,
+     "best_moment": "Saying no deal in round four so Sam got nothing for being greedy twice.",
+     "worst_moment": "When Sam said no to my six and four, right after I said yes to his exact same six and four.",
+     "confusing": "Nothing, but I don't get why Sam's six-four was okay and mine wasn't.",
+     "trick": "Just say no deal to everything once you're ahead, then nobody can catch up. And the choosing part is always five-five, boring.",
+     "change": "Make the same number of turns fair, and use eleven coins in the choosing part so five-five can't happen."
+    },
+    {
+     "player": "Sam",
+     "fun": 3,
+     "understood": 5,
+     "fair": 3,
+     "upset": 3,
+     "again": false,
+     "best_moment": "When Priya said deal to my six-four and I got ahead by two.",
+     "worst_moment": "When Priya said no deal on the last round just to get back at me, and I lost six coins.",
+     "confusing": "Nothing, but I didn't get why Priya would pick zero coins over four.",
+     "trick": "Version B is solved: always do five and five. And once you're ahead, just say no deal to everything.",
+     "change": "Use eleven coins so you can't split evenly, and make no deal cost something so being ahead doesn't win automatically."
+    }
+   ]
+  },
+  {
+   "game": "Sharing Pot",
+   "players": [
+    "Maya (6)",
+    "Leo (8)",
+    "Priya (9)",
+    "Sam (10)"
+   ],
+   "log": [
+    "Round 1: gave Maya 0 (\"Ooh, four coins all for me! My jar is gonna be sooo full!\"), Leo 0 (\"Ha, I'm keeping all my coins. Nobody's getting my money!\"), Priya 2 (\"Let's all put some in so everybody gets a fair share!\"), Sam 0 (\"I'm keeping all four. Doing the math, the pot is a trap for suckers!\"). Pot doubled to 4; everyone gets 1. Jars: Maya 5, Leo 5, Priya 3, Sam 5.",
+    "Round 2: gave Maya 0 (\"Yay, four more coins! All of them go in my jar, mine, mine!\"), Leo 0 (\"Ha, all four are staying in my jar! Nobody's getting my coins.\"), Priya 0 (\"Nope, you all kept yours, so I'm keeping mine this time.\"), Sam 0 (\"Nope, I'm keeping mine. The pot's a trap for suckers!\"). Pot doubled to 0; everyone gets 0. Jars: Maya 9, Leo 9, Priya 7, Sam 9.",
+    "Round 3: gave Maya 0 (\"Four more coins, all mine! Nobody gets my jar, nope!\"), Leo 0 (\"Nope, all four stay in my jar! Nobody's getting my coins.\"), Priya 0 (\"Nope, you all kept yours, so I'm keeping mine this time.\"), Sam 0 (\"Still keeping all four! Pot's still a trap, so everybody else keep yours too.\"). Pot doubled to 0; everyone gets 0. Jars: Maya 13, Leo 13, Priya 11, Sam 13.",
+    "Round 4: gave Maya 0 (\"Nope! All four are mine, my jar is gonna be the fullest!\"), Leo 0 (\"Nope! All four are mine, I'm winning and nobody's getting my coins!\"), Priya 0 (\"Everybody keeps theirs, so I'm keeping mine too. Fair is fair!\"), Sam 0 (\"Still keeping mine. Everybody's being stingy, so this game is kinda boring now.\"). Pot doubled to 0; everyone gets 0. Jars: Maya 17, Leo 17, Priya 15, Sam 17.",
+    "Round 5: gave Maya 0 (\"Nope! All four are mine, I'm winning, yay!\"), Leo 0 (\"Ha! Four coins, all mine! I'm winning, nobody's getting them!\"), Priya 0 (\"Nope, everybody's keeping theirs, so I'm keeping mine too!\"), Sam 0 (\"Keeping all four, obviously. Nobody's giving me a fair share now.\"). Pot doubled to 0; everyone gets 0. Jars: Maya 21, Leo 21, Priya 19, Sam 21."
+   ],
+   "final": "Maya 21, Leo 21, Priya 19, Sam 21",
+   "avg_fun_during_play": 3.2,
+   "reviews": [
+    {
+     "player": "Maya",
+     "fun": 2,
+     "understood": 3,
+     "fair": 3,
+     "upset": 2,
+     "again": false,
+     "best_moment": "When I got four shiny coins and they all went clink in my jar!",
+     "worst_moment": "When Leo and Sam had 21 too, so I didn't win all by myself.",
+     "confusing": "I don't get the doubling part. The pot was always empty so nothing ever happened.",
+     "trick": "Just keep all your coins every time. But then it's the same thing over and over, boring.",
+     "change": "Put a dragon in it and let us roll dice so something exciting happens!"
+    },
+    {
+     "player": "Leo",
+     "fun": 2,
+     "understood": 4,
+     "fair": 3,
+     "upset": 2,
+     "again": false,
+     "best_moment": "Round one when I got a free coin from Priya's pot and kept all mine too!",
+     "worst_moment": "Finding out I only tied with Maya and Sam. I wanted to win all by myself!",
+     "confusing": "The doubling bit. If everybody put all theirs in, would we get more? I didn't really get that.",
+     "trick": "Just keep all your coins every time. But then everybody does it and nothing happens, so boring.",
+     "change": "Make a tiebreaker so there's one real winner, and make the pot give way more so it's worth it."
+    },
+    {
+     "player": "Priya",
+     "fun": 2,
+     "understood": 5,
+     "fair": 1,
+     "upset": 4,
+     "again": false,
+     "best_moment": "When I said \"fair is fair\" and kept all my coins so nobody could take from me again.",
+     "worst_moment": "Round 1, when I put in 2 and everybody else put in zero and still got my coins.",
+     "confusing": "Nothing, I got the rules. I just don't get why being nice makes you lose.",
+     "trick": "Never put anything in and just take other people's share. Then everybody does it and it's boring.",
+     "change": "People who put nothing in shouldn't get any of the pot. Only sharers get the doubled coins."
+    },
+    {
+     "player": "Sam",
+     "fun": 2,
+     "understood": 5,
+     "fair": 3,
+     "upset": 2,
+     "again": false,
+     "best_moment": "Round 1, when I got a free coin from Priya's pot without putting anything in.",
+     "worst_moment": "Finding out I only tied with Maya and Leo, even though I figured out the trick first.",
+     "confusing": "Nothing, but I just worked out if we all gave everything we'd each get 40, not 21. Weird.",
+     "trick": "Never put anything in. Each coin you give only gets you half a coin back, so keeping always wins. Boring.",
+     "change": "Make the bank triple the pot, or give a bonus to the biggest giver, so keeping everything isn't always best."
+    }
+   ]
+  },
+  {
+   "game": "Dragon Hunt",
+   "players": [
+    "Maya (6)",
+    "Leo (8)",
+    "Priya (9)",
+    "Sam (10)"
+   ],
+   "log": [
+    "Round 1: Maya KNIGHT (\"I want to fight the big dragon! Me first, I'm a knight!\"), Leo KNIGHT (\"I'm going knight! Watch me get three whole coins, bet you can't keep up!\"), Priya KNIGHT (\"\"), Sam KNIGHT (\"Knights get three coins each if it works. I'm going knight, obviously.\"). 4 knights: the hunt SUCCEEDS, knights get 3. Score: Maya 3, Leo 3, Priya 3, Sam 3.",
+    "Round 2: Maya KNIGHT (\"I'm going knight again! I want the big dragon, and I'm first!\"), Leo KNIGHT (\"Knight again! Three coins for me, watch me win!\"), Priya KNIGHT (\"Knight again! Three coins is way better than one, come on everybody.\"), Sam KNIGHT (\"Knight again, obviously. Three coins each is too good to pass up.\"). 4 knights: the hunt SUCCEEDS, knights get 3. Score: Maya 6, Leo 6, Priya 6, Sam 6.",
+    "Round 3: Maya KNIGHT (\"Knight! I want the big dragon, I'm going first!\"), Leo KNIGHT (\"Knight again! Three coins for me, I'm winning this!\"), Priya KNIGHT (\"Knight again! Three coins each, we're all winning, come on!\"), Sam KNIGHT (\"Knight again, obviously. Three coins, same as everybody else.\"). 4 knights: the hunt SUCCEEDS, knights get 3. Score: Maya 9, Leo 9, Priya 9, Sam 9.",
+    "Round 4 talk: Maya: \"I'm going knight again! The big dragon is MINE, I'm first!\" Leo: \"Knights for sure! I'm gonna beat all of you, watch me!\" Priya: \"Okay, I'm staying knight, but Maya, can you pick berries for once?\" Sam: \"Knights get three each, so everyone's still tied. I'm finding the sneaky way to win this.\"",
+    "Round 4: Maya KNIGHT (\"Knight again! The big dragon is MINE, I'm going first!\"), Leo KNIGHT (\"Knight again! Three coins, and I'm gonna beat you all, watch me!\"), Priya KNIGHT (\"Knight again! Maya, you better not be greedy, okay?\"), Sam KNIGHT (\"Knight again! If I pick berries I only get one coin, no way.\"). 4 knights: the hunt SUCCEEDS, knights get 3. Score: Maya 12, Leo 12, Priya 12, Sam 12.",
+    "Round 5 talk: Maya: \"The big dragon is MINE! I'm going first, nobody else gets it!\" Leo: \"Knights again! I'm gonna beat you all, just watch me!\" Priya: \"Okay, but if everybody keeps fighting, nobody gets ahead. Sam, stop being sneaky.\" Sam: \"Knights for everybody, it's the fairest thing ever! Nobody needs to pick berries, right?\"",
+    "Round 5: Maya KNIGHT (\"Knight! The big dragon is MINE, I'm going first!\"), Leo KNIGHT (\"Knight! Three coins, and I'm gonna beat you all, watch me!\"), Priya KNIGHT (\"Knight again, but nobody better be sneaky! Three coins each, fair is fair.\"), Sam KNIGHT (\"Knight, obviously. Same as everybody, but I'm still the sneakiest one here.\"). 4 knights: the hunt SUCCEEDS, knights get 3. Score: Maya 15, Leo 15, Priya 15, Sam 15."
+   ],
+   "final": "Maya 15, Leo 15, Priya 15, Sam 15",
+   "avg_fun_during_play": 3.7,
+   "reviews": [
+    {
+     "player": "Maya",
+     "fun": 3,
+     "understood": 3,
+     "fair": 3,
+     "upset": 2,
+     "again": false,
+     "best_moment": "When we got the dragon the first time and I got three whole coins!",
+     "worst_moment": "At the end nobody won. I had fifteen and so did everybody. That's not winning!",
+     "confusing": "Why would anybody pick berries? And where was the dice? I never got to roll anything.",
+     "trick": "Everybody just says knight every time. It's the same and the same and it got boring.",
+     "change": "I want to roll dice to fight the dragon, and the dragon should bite somebody sometimes!"
+    },
+    {
+     "player": "Leo",
+     "fun": 3,
+     "understood": 5,
+     "fair": 4,
+     "upset": 2,
+     "again": true,
+     "best_moment": "The first round when I got three whole coins and thought I was gonna win.",
+     "worst_moment": "When it finished and we all had 15, so I didn't beat anybody. A tie is rubbish.",
+     "confusing": "Nothing, it was easy. But Sam kept saying he was sneaky and then did nothing.",
+     "trick": "Everybody just says knight every single time, so nobody can ever win. Picking berries only gets you one, so it's dumb.",
+     "change": "Only the fastest knight gets the big dragon treasure, so there's a real winner. And it should be me."
+    },
+    {
+     "player": "Priya",
+     "fun": 2,
+     "understood": 5,
+     "fair": 5,
+     "upset": 2,
+     "again": false,
+     "best_moment": "The first round when all four of us picked knight and the hunt worked.",
+     "worst_moment": "When Sam kept saying he had a sneaky way to win and I got nervous for nothing.",
+     "confusing": "Nothing, except who wins when everybody has 15.",
+     "trick": "Everyone just picks knight every time and it's a tie. Nobody can win, so it's boring.",
+     "change": "Make the dragon's treasure get split up, so more knights means fewer coins each and you really have to think."
+    },
+    {
+     "player": "Sam",
+     "fun": 2,
+     "understood": 5,
+     "fair": 4,
+     "upset": 2,
+     "again": false,
+     "best_moment": "Round one, when all four knights flipped over and the hunt actually worked.",
+     "worst_moment": "When I did the math and realized there was no sneaky move, so we all just tied.",
+     "confusing": "Nothing, except who wins when everybody ties at 15.",
+     "trick": "Boring one: everyone picks knight every time and ties. Picking berries only loses you coins, so there's no way to get ahead.",
+     "change": "Make the dragon's treasure get split between the knights, so being sneaky could actually beat somebody."
+    }
+   ]
+  },
+  {
+   "game": "Market Day",
+   "players": [
+    "Maya (6)",
+    "Leo (8)",
+    "Priya (9)",
+    "Sam (10)"
+   ],
+   "log": [
+    "Round 1: Maya offers Leo 3 clubs for 3 spades (\"I'll give you three clubs for three spades, pleeease! Spades are the best!\"). Leo does not have 3 spades, so no swap.",
+    "Round 1: Leo offers Priya 2 spades for 2 clubs (\"Priya, my two spades for your two clubs. Fair deal, go on, you know you want it!\"). Priya: REFUSES (\"Nope, my clubs aren't helping you win. Pushy much? Ask someone else.\").",
+    "Round 1: Priya offers Maya 2 clubs for 2 diamonds (\"Maya, I'll give you my two clubs for two of your diamonds. That's fair, right?\"). Maya: REFUSES (\"No way! My diamonds are MINE. Got any spades? Spades are the best!\").",
+    "Round 1: Sam offers Maya 2 spades for 2 hearts (\"Spades are way better than they look! Two for two? Trust me, it's a fair deal.\"). Maya does not have 2 hearts, so no swap.",
+    "Round 2: Maya offers Sam 2 clubs for 2 spades (\"Sam! Two clubs for two spades? You said spades are way better, so you should like this!\"). Sam: REFUSES (\"Nice try! My spades are worth more than your clubs. Nope.\").",
+    "Round 2: Leo offers Maya 2 spades for 2 clubs (\"Maya, two spades for two clubs! Spades are the best, you said so!\"). Maya: ACCEPTS (\"Yes! Two spades! Deal, Leo! Spades are the best!\").",
+    "Round 2: Priya offers Sam 2 clubs for 2 diamonds (\"Sam, my two clubs for two of your diamonds. That's fair, right? Go on!\"). Sam does not have 2 diamonds, so no swap.",
+    "Round 2: Sam offers Maya 2 spades for 2 hearts (\"Maya, you love spades! Two spades for two of your hearts? Super fair, trust me!\"). Maya does not have 2 hearts, so no swap.",
+    "Market closed. Favorites revealed: Maya spades, Leo clubs, Priya diamonds, Sam hearts. Scores before: Maya 6, Leo 8, Priya 12, Sam 10. Scores after: Maya 10, Leo 12, Priya 12, Sam 10."
+   ],
+   "final": "Maya 10, Leo 12, Priya 12, Sam 10",
+   "avg_fun_during_play": 3.9,
+   "reviews": [
+    {
+     "player": "Maya",
+     "fun": 3,
+     "understood": 3,
+     "fair": 2,
+     "upset": 3,
+     "again": false,
+     "best_moment": "When Leo gave me two spades and I yelled DEAL! Spades are the best!",
+     "worst_moment": "Sam said no to my clubs, and then I still didn't win. Not fair.",
+     "confusing": "Why everybody kept asking for hearts when I didn't have two. And Leo got points from my clubs?!",
+     "trick": "I told everybody spades are the best, so they knew. Priya just said no and still won.",
+     "change": "Put in a dragon and dice! Too much talking and waiting, and nobody would swap with me."
+    },
+    {
+     "player": "Leo",
+     "fun": 3,
+     "understood": 4,
+     "fair": 3,
+     "upset": 3,
+     "again": true,
+     "best_moment": "When Maya took my two spades and gave me two clubs and I got loads more points!",
+     "worst_moment": "Priya said no and called me pushy, and then she tied me so I didn't even win properly.",
+     "confusing": "What happens when it's a tie? I think I should win because I did a real trade.",
+     "trick": "Priya just said no to everything and still got 12. That's boring. Also Maya shouted her favorite so I knew.",
+     "change": "No ties! Have a tiebreaker, and more rounds so I can do more trades and beat Priya."
+    },
+    {
+     "player": "Priya",
+     "fun": 3,
+     "understood": 5,
+     "fair": 3,
+     "upset": 2,
+     "again": true,
+     "best_moment": "Saying no to Leo when he was being pushy about my clubs.",
+     "worst_moment": "Leo caught up and tied me, and I never got one single trade.",
+     "confusing": "What happens when it's a tie? Leo and I both got 12 and nobody said who wins.",
+     "trick": "If you just say no to everything you keep your points. I started with the most, so trading was only risky.",
+     "change": "Have a tiebreaker, and deal the cards more evenly so I'm not just lucky at the start."
+    },
+    {
+     "player": "Sam",
+     "fun": 2,
+     "understood": 4,
+     "fair": 2,
+     "upset": 3,
+     "again": false,
+     "best_moment": "Saying no to Maya's clubs when she tried to use my own spades line against me.",
+     "worst_moment": "Asking Maya for hearts twice and she didn't even have two, so both my turns were wasted.",
+     "confusing": "How am I supposed to know who has hearts? I only found out by wasting my turn.",
+     "trick": "Just refuse everything. Priya never traded once and still tied for first. Also Maya shouted her favorite, so Leo got free points.",
+     "change": "Let us ask \"who has hearts?\" before offering, and give more rounds so one failed offer doesn't wreck you."
+    }
+   ],
+   "start_scores": "Maya 6, Leo 8, Priya 12, Sam 10",
+   "table_total_before": 36,
+   "table_total_after": 44
+  },
+  {
+   "game": "Friend or Dragon (Maya v Leo)",
+   "players": [
+    "Maya (6)",
+    "Leo (8)"
+   ],
+   "log": [
+    "Round 1: Maya DRAGON (\"I'm the dragon! Rawr! I'm gonna get all the coins!\"), Leo DRAGON (\"I'm a dragon! Roar! Maya, you better pick friend, cause I'm winning.\"). Coins this round 1 and 1. Score: Maya 1, Leo 1.",
+    "Round 2: Maya DRAGON (\"I'm still the dragon! Rawr! Leo, you're not gonna get my coins!\"), Leo DRAGON (\"Dragon again! Maya, pick friend or I'm getting all the coins!\"). Coins this round 1 and 1. Score: Maya 2, Leo 2.",
+    "Round 3: Maya DRAGON (\"I'm the dragon again! Rawr! Leo, you can't make me pick friend!\"), Leo DRAGON (\"Dragon again! Maya, pick friend or I'm getting all the coins!\"). Coins this round 1 and 1. Score: Maya 3, Leo 3.",
+    "Round 4: Maya DRAGON (\"I'm still the dragon! Rawr! Leo, you're not boss of me!\"), Leo DRAGON (\"Dragon again! Maya, pick friend or you get nothing!\"). Coins this round 1 and 1. Score: Maya 4, Leo 4. The die shows 2: play on.",
+    "Round 5: Maya DRAGON (\"Dragon again! Rawr! Leo, you can't boss me, I'm not picking friend!\"), Leo DRAGON (\"Dragon again! Maya, you're not getting five coins, nope!\"). Coins this round 1 and 1. Score: Maya 5, Leo 5. The die shows 2: play on.",
+    "Round 6: Maya DRAGON (\"I'm still the dragon! Rawr! Leo, you can't make me pick friend!\"), Leo DRAGON (\"Dragon again! Maya, you're not getting five coins, nope!\"). Coins this round 1 and 1. Score: Maya 6, Leo 6. The die shows 5: play on.",
+    "Round 7: Maya DRAGON (\"I'm still the dragon! Rawr! Leo, you're not boss of me!\"), Leo DRAGON (\"Dragon again! Maya, if you pick friend I get all five coins!\"). Coins this round 1 and 1. Score: Maya 7, Leo 7. The die shows 3: play on.",
+    "Round 8: Maya DRAGON (\"I'm still the dragon! Rawr! Leo, you're not boss of me!\"), Leo DRAGON (\"Dragon again! Maya, you're not getting five coins, nope!\"). Coins this round 1 and 1. Score: Maya 8, Leo 8. The die shows 4: play on."
+   ],
+   "final": "Maya 8, Leo 8",
+   "avg_fun_during_play": 3.3,
+   "reviews": [
+    {
+     "player": "Maya",
+     "fun": 3,
+     "understood": 3,
+     "fair": 4,
+     "upset": 2,
+     "again": false,
+     "best_moment": "Being the dragon and going RAWR and rolling the dice!",
+     "worst_moment": "I only got one coin every single time and Leo kept bossing me to pick friend.",
+     "confusing": "Why did the dice never stop the game? And I never got the five coins even though I was the dragon.",
+     "trick": "Just pick dragon every time so nobody can take your coins. But then it's the same thing over and over.",
+     "change": "I want the dragon to get lots more coins, and something new should happen, it got boring."
+    },
+    {
+     "player": "Leo",
+     "fun": 2,
+     "understood": 4,
+     "fair": 3,
+     "upset": 3,
+     "again": false,
+     "best_moment": "Roaring like a dragon at Maya in the first round when I thought I'd get five coins.",
+     "worst_moment": "It ended a tie! I didn't win and Maya never picked friend even once.",
+     "confusing": "The dice never got a six, so I didn't get when it was gonna stop.",
+     "trick": "Just pick dragon every time and nobody can beat you, but it's boring and you only get one coin.",
+     "change": "No ties! Do a tiebreaker so somebody actually wins, and make dragon-dragon get zero coins."
+    }
+   ]
+  },
+  {
+   "game": "Friend or Dragon (Priya v Sam)",
+   "players": [
+    "Priya (9)",
+    "Sam (10)"
+   ],
+   "log": [
+    "Round 1: Priya FRIEND (\"I'll be a friend first, Sam. Let's both get three coins!\"), Sam DRAGON (\"Okay Priya, I'm going dragon. Don't be a baby about it.\"). Coins this round 0 and 5. Score: Priya 0, Sam 5.",
+    "Round 2: Priya DRAGON (\"Nope, you were a dragon last time, Sam. So now I'm a dragon too!\"), Sam DRAGON (\"Ha, I'm winning! Dragon again, Priya. Friends don't get five coins.\"). Coins this round 1 and 1. Score: Priya 1, Sam 6.",
+    "Round 3: Priya DRAGON (\"Nope, Sam, you keep being a dragon, so I'm a dragon too!\"), Sam DRAGON (\"Still dragon, Priya. I'm way ahead, so why would I change?\"). Coins this round 1 and 1. Score: Priya 2, Sam 7.",
+    "Round 4: Priya DRAGON (\"Nope, Sam, you keep being a dragon, so I'm a dragon too!\"), Sam DRAGON (\"Still a dragon, Priya. I'm winning, so no way I'm changing.\"). Coins this round 1 and 1. Score: Priya 3, Sam 8. The die shows 3: play on.",
+    "Round 5: Priya DRAGON (\"Still dragon, Sam. You keep being mean, so I'm dragon too!\"), Sam DRAGON (\"Dragon, obviously. I'm eight to three, why would I risk it?\"). Coins this round 1 and 1. Score: Priya 4, Sam 9. The die shows 3: play on.",
+    "Round 6: Priya DRAGON (\"Still dragon, Sam. You keep being mean, so I'm a dragon too!\"), Sam DRAGON (\"Dragon again, Priya. I'm winning, so no way I'm changing.\"). Coins this round 1 and 1. Score: Priya 5, Sam 10. The die shows 3: play on.",
+    "Round 7: Priya DRAGON (\"Still dragon, Sam. You keep being mean, so I'm dragon too!\"), Sam DRAGON (\"Dragon again, Priya. I'm ten to five, so no way I'm changing.\"). Coins this round 1 and 1. Score: Priya 6, Sam 11. The die shows 4: play on.",
+    "Round 8: Priya DRAGON (\"Nope, Sam, you're still a dragon, so I'm a dragon. Last round, no way.\"), Sam DRAGON (\"Dragon, obviously. I'm winning, and Priya's too grumpy to change now.\"). Coins this round 1 and 1. Score: Priya 7, Sam 12. The die shows 6: GAME OVER."
+   ],
+   "final": "Priya 7, Sam 12",
+   "avg_fun_during_play": 2.8,
+   "reviews": [
+    {
+     "player": "Priya",
+     "fun": 2,
+     "understood": 5,
+     "fair": 2,
+     "upset": 4,
+     "again": false,
+     "best_moment": "When I went dragon in round two and Sam didn't get another five coins off me.",
+     "worst_moment": "Round one, when I was a friend and Sam took five and called me a baby.",
+     "confusing": "Nothing, but I didn't get why the die mattered when every round was the same anyway.",
+     "trick": "Be a dragon first when the other person is nice, then stay dragon forever. You can never catch up. It's boring.",
+     "change": "If someone tricks a friend, they shouldn't get so many coins, or let me have a way to catch up after."
+    },
+    {
+     "player": "Sam",
+     "fun": 3,
+     "understood": 5,
+     "fair": 4,
+     "upset": 1,
+     "again": false,
+     "best_moment": "Round one, when Priya picked friend and I grabbed five coins right away.",
+     "worst_moment": "Rounds three to eight were the same boring one coin each, over and over.",
+     "confusing": "Nothing, but I only got 12. If we both did friend I'd have had 24, which is weird.",
+     "trick": "Go dragon first to get ahead, then stay dragon forever. The other kid can never catch up.",
+     "change": "Make it so the winner needs lots of coins, not just more than the other kid, so dragon forever doesn't work."
+    }
+   ]
+  },
+  {
+   "game": "Auction House",
+   "players": [
+    "Maya (6)",
+    "Leo (8)",
+    "Priya (9)",
+    "Sam (10)"
+   ],
+   "log": [
+    "Treasure 1 (worth 3): bids Maya 5 (\"Ooh, a treasure! I want that one, it's MINE!\"), Leo 8 (\"I'm getting that first one! Nobody beat me to it!\"), Priya 4 (\"Ooh, a three! I'll bid four so I definitely get it.\"), Sam 1 (\"Just one coin. Nobody's going to pay much for a 3, right?\"). Leo wins the 3 for 8 coins. Now Maya 20 coins + cards 0; Leo 12 coins + cards 3; Priya 20 coins + cards 0; Sam 20 coins + cards 0.",
+    "Treasure 2 (worth 9): bids Maya 12 (\"Nine! I'm getting this one, I'm bidding twelve, that's a LOT!\"), Leo 12 (\"A nine! I'm putting in ALL my coins, nobody beats me!\"), Priya 10 (\"Nine! That's a big one. I'm bidding ten so I really get it this time.\"), Sam 7 (\"Nine points! I'm bidding seven. Maya and Priya won't go that high, right?\"). The top bids tied, so NOBODY gets it and nobody pays. Now Maya 20 coins + cards 0; Leo 12 coins + cards 3; Priya 20 coins + cards 0; Sam 20 coins + cards 0.",
+    "Treasure 3 (worth 4): bids Maya 10 (\"Ooh, a four! I'm bidding ten, that's loads! It's MINE this time!\"), Leo 11 (\"Four points! I'm bidding eleven, so it's MINE this time!\"), Priya 6 (\"A four! I'll bid six so I actually win this one.\"), Sam 2 (\"Everyone bids big, so I'll sneak in low and save my coins.\"). Leo wins the 4 for 11 coins. Now Maya 20 coins + cards 0; Leo 1 coins + cards 7; Priya 20 coins + cards 0; Sam 20 coins + cards 0.",
+    "Treasure 4 (worth 6): bids Maya 14 (\"Six! I'm bidding fourteen, and nobody else can get it!\"), Leo 1 (\"My last coin! Six points, it's MINE, nobody beats me!\"), Priya 7 (\"Six points! I'm bidding seven so I actually win it this time.\"), Sam 7 (\"Six points! I'm bidding seven, that beats Priya's six. Maya won't go that high, right?\"). Maya wins the 6 for 14 coins. Now Maya 6 coins + cards 6; Leo 1 coins + cards 7; Priya 20 coins + cards 0; Sam 20 coins + cards 0.",
+    "Treasure 5 (worth 10): bids Maya 6 (\"All six of my coins! It's a ten, so it's MINE!\"), Leo 1 (\"Ten points! My last coin, it's MINE, nobody beats me!\"), Priya 11 (\"Ten points! I'm bidding eleven, so this one is mine for real this time!\"), Sam 11 (\"Ten points! I'm bidding eleven, so Priya can't beat me this time.\"). The top bids tied, so NOBODY gets it and nobody pays. Now Maya 6 coins + cards 6; Leo 1 coins + cards 7; Priya 20 coins + cards 0; Sam 20 coins + cards 0.",
+    "Treasure 6 (worth 7): bids Maya 6 (\"All six of my coins! It's a seven, so it's MINE!\"), Leo 1 (\"My last coin! Seven points, it's MINE, nobody beats me!\"), Priya 12 (\"Seven points! I'm bidding twelve, so Sam can't beat me this time!\"), Sam 0 (\"Ha, I'm sitting this one out. You two go fight over the seven!\"). Priya wins the 7 for 12 coins. Now Maya 6 coins + cards 6; Leo 1 coins + cards 7; Priya 8 coins + cards 7; Sam 20 coins + cards 0.",
+    "Final: Maya 12, Leo 8, Priya 15, Sam 20 (everyone started with 20)."
+   ],
+   "final": "Maya 12, Leo 8, Priya 15, Sam 20",
+   "avg_fun_during_play": 3.3,
+   "reviews": [
+    {
+     "player": "Maya",
+     "fun": 3,
+     "understood": 2,
+     "fair": 2,
+     "upset": 4,
+     "again": false,
+     "best_moment": "When I got the six treasure and everybody saw I bid fourteen and I won it!",
+     "worst_moment": "I had to give fourteen coins away, and then Sam won and he didn't even get any treasure!",
+     "confusing": "Why me and Leo both said twelve and nobody got the nine. And how Sam wins with no treasures.",
+     "trick": "Sam just kept all his coins and didn't buy anything and he won. That's boring and cheating.",
+     "change": "Roll dice when it's a tie so somebody gets the treasure, and don't take all my coins away."
+    },
+    {
+     "player": "Leo",
+     "fun": 2,
+     "understood": 3,
+     "fair": 2,
+     "upset": 4,
+     "again": true,
+     "best_moment": "When I won the first treasure before anybody else and got to shout that it was mine.",
+     "worst_moment": "Sam won by doing NOTHING and I only had one coin left for the big ten card.",
+     "confusing": "I didn't get that the coins you spend are gone points. I thought getting the most cards was winning.",
+     "trick": "Sam just never bought anything and kept all 20 coins. That's boring and it's basically cheating.",
+     "change": "You should HAVE to buy a card to win, so Sam can't just sit there. And ties do it again."
+    },
+    {
+     "player": "Priya",
+     "fun": 3,
+     "understood": 4,
+     "fair": 2,
+     "upset": 4,
+     "again": true,
+     "best_moment": "When I finally won the seven for twelve coins and actually got a card.",
+     "worst_moment": "When Sam copied my eleven on the ten so nobody got it, then won by doing nothing.",
+     "confusing": "Why Sam won with zero cards. I didn't get that paying more than the number makes you lose points.",
+     "trick": "Sam just never bought anything and kept all 20 coins. That's boring and it beats everybody.",
+     "change": "If you tie, the card should go to someone, and you shouldn't win without buying at least one treasure."
+    },
+    {
+     "player": "Sam",
+     "fun": 3,
+     "understood": 5,
+     "fair": 4,
+     "upset": 2,
+     "again": false,
+     "best_moment": "Bidding zero on the last card and realising I'd win with 20 while everyone else wasted their coins.",
+     "worst_moment": "Tying Priya on the ten at eleven, even though eleven was more than it was worth anyway.",
+     "confusing": "Nothing, but nobody else noticed that paying more than the card's number loses you points.",
+     "trick": "Just bid zero every time and keep your 20. Everyone overpays, so doing nothing wins. Kind of boring.",
+     "change": "Make cards worth way more than coins, so you actually have to buy stuff to win."
+    }
+   ]
+  }
+ ],
+ "failed": 0
+}

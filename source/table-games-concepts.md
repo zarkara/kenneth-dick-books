@@ -1,5 +1,7 @@
 # Budgetland table games: concept exploration
 
+> **Superseded.** These were the first concepts (rules version 0.2). They were playtested and several broke. See `table-games-playtest.md` for what happened, `table-games-rules.md` for the revised rules (version 0.3) and `table-games-facilitator.md` for the facilitator's training and scripts.
+
 Nine concept games that teach one idea each from game theory, using only pieces most homes already own. Status: **concepts, not yet playtested.** The rules are complete enough to try at a kitchen table, but the numbers (coins per round, target scores, number of rounds) are first guesses and need testing with real children.
 
 ## The idea
