@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Today we play! | Budgetland Table Games</title>
+<link rel="icon" href="../../../brand/logo-512.jpg">
+<style>
+  :root { --purple:#5a3fd6; --purple-d:#2f1f86; --orange:#f5a623; --green:#c5dc6b; --ink:#1f1b2e; --gold:#f2c23c; --gold-d:#b98a10; }
+  * { box-sizing:border-box; margin:0; }
+  html, body { height:100%; background:#120c33; overflow:hidden; font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif; }
+  /* 16:9 stage that always fits the screen; 1 unit (--u) is 1/1920 of the stage width */
+  .stage { --u:min(100vw / 1920, 100vh / 1080); position:absolute; left:50%; top:50%; width:calc(1920 * var(--u)); height:calc(1080 * var(--u)); transform:translate(-50%,-50%); overflow:hidden; color:#fff;
+    background:radial-gradient(circle at 78% 42%, #7d63f0 0, var(--purple) 32%, var(--purple-d) 75%); }
+  .splash { position:absolute; border-radius:46% 54% 60% 40% / 52% 40% 60% 48%; background:var(--green); opacity:.95; }
+  .s1 { left:calc(1060 * var(--u)); top:calc(150 * var(--u)); width:calc(800 * var(--u)); height:calc(760 * var(--u)); transform:rotate(-8deg); animation:breathe 7s ease-in-out infinite; }
+  .s2 { left:calc(-160 * var(--u)); top:calc(-180 * var(--u)); width:calc(520 * var(--u)); height:calc(460 * var(--u)); background:var(--orange); opacity:.9; }
+  .s3 { left:calc(-120 * var(--u)); top:calc(860 * var(--u)); width:calc(900 * var(--u)); height:calc(420 * var(--u)); background:#3b2a9a; opacity:.7; }
+  .hero { position:absolute; left:calc(1130 * var(--u)); top:calc(210 * var(--u)); width:calc(660 * var(--u)); height:calc(640 * var(--u)); object-fit:contain; filter:drop-shadow(0 calc(18 * var(--u)) calc(22 * var(--u)) rgba(0,0,0,.35)); animation:bob 3.2s ease-in-out infinite; }
+  .kicker, h1, .hook, .need, .brand { z-index:3; } .hero { z-index:2; } #coins { position:absolute; inset:0; z-index:1; }
+  body.still .ui { display:none; }
+  .kicker { position:absolute; left:calc(110 * var(--u)); top:calc(150 * var(--u)); font-size:calc(54 * var(--u)); font-weight:800; letter-spacing:.14em; color:var(--ink); background:var(--gold); padding:calc(10 * var(--u)) calc(34 * var(--u)); border-radius:999px; transform:rotate(-3deg); animation:pop 1.6s ease-in-out infinite; }
+  h1 { position:absolute; left:calc(110 * var(--u)); top:calc(290 * var(--u)); width:calc(1020 * var(--u)); font-size:calc(150 * var(--u)); line-height:.98; font-weight:900; text-shadow:0 calc(8 * var(--u)) 0 rgba(0,0,0,.28); }
+  h1.long { font-size:calc(124 * var(--u)); }
+  .hook { position:absolute; left:calc(110 * var(--u)); top:calc(650 * var(--u)); width:calc(1000 * var(--u)); font-size:calc(58 * var(--u)); line-height:1.2; font-weight:700; color:#fff6c9; }
+  .need { position:absolute; left:calc(110 * var(--u)); top:calc(860 * var(--u)); font-size:calc(34 * var(--u)); font-weight:700; background:rgba(0,0,0,.28); padding:calc(12 * var(--u)) calc(28 * var(--u)); border-radius:calc(18 * var(--u)); }
+  .brand { position:absolute; right:calc(60 * var(--u)); bottom:calc(40 * var(--u)); display:flex; align-items:center; gap:calc(20 * var(--u)); background:#fff; color:var(--ink); border-radius:999px; padding:calc(10 * var(--u)) calc(34 * var(--u)) calc(10 * var(--u)) calc(12 * var(--u)); font-weight:800; font-size:calc(34 * var(--u)); box-shadow:0 calc(8 * var(--u)) calc(20 * var(--u)) rgba(0,0,0,.3); }
+  .brand img { width:calc(92 * var(--u)); height:calc(92 * var(--u)); border-radius:50%; }
+  .brand small { display:block; font-size:calc(22 * var(--u)); font-weight:700; color:var(--purple); letter-spacing:.08em; }
+  .coin { position:absolute; top:calc(-90 * var(--u)); width:calc(70 * var(--u)); height:calc(70 * var(--u)); border-radius:50%; background:radial-gradient(circle at 35% 30%, #fff3b0, var(--gold) 55%, var(--gold-d)); border:calc(4 * var(--u)) solid var(--gold-d); animation:fall linear infinite; }
+  @keyframes fall { to { transform:translateY(calc(1260 * var(--u))) rotate(540deg); } }
+  @keyframes bob { 50% { transform:translateY(calc(-26 * var(--u))) rotate(2deg); } }
+  @keyframes pop { 50% { transform:rotate(-3deg) scale(1.07); } }
+  @keyframes breathe { 50% { transform:rotate(-5deg) scale(1.04); } }
+  .ui { position:fixed; left:12px; bottom:10px; display:flex; flex-wrap:wrap; gap:8px; opacity:0; transition:opacity .4s; }
+  body.fresh .ui { opacity:1; }
+  body:hover .ui, .ui:focus-within { opacity:1; }
+  .ui button, .ui a { font:inherit; font-size:14px; font-weight:700; padding:6px 12px; border-radius:999px; border:0; background:#fff; color:var(--ink); cursor:pointer; text-decoration:none; }
+  body.still .coin, body.still .hero, body.still .kicker, body.still .s1 { animation:none; }
+  @media (prefers-reduced-motion: reduce) { .coin, .hero, .kicker, .s1 { animation:none; } }
+</style></head>
+<body>
+<div class="stage" id="stage">
+  <div class="splash s2"></div><div class="splash s3"></div><div class="splash s1"></div>
+  <div id="coins"></div>
+  <img class="hero" id="hero" alt="">
+  <div class="kicker">TODAY WE PLAY</div>
+  <h1 id="title"></h1>
+  <p class="hook" id="hook"></p>
+  <p class="need" id="need"></p>
+  <div class="brand"><img src="../../../brand/logo-512.jpg" alt=""><span>Budgetland Table Games<small>KENNETH DICK BOOKS · READ. LISTEN. LEARN.</small></span></div>
+</div>
+<div class="ui"><button id="prev" type="button">◀ Previous</button><button id="next" type="button">Next ▶</button><button id="full" type="button">Full screen</button><a id="pic" download>Save as picture</a><a href="../">Back to the games</a></div>
+<script>
+const A = '../../../characters/';
+const GAMES = [
+  ['the-dragons-dare', "The Dragon's Dare", 'Can you sneak the coins before the dragon wakes? Get ready to ROAR!', 'You need: coins and one die', A + 'debt-dragon.png'],
+  ['wait-for-it', 'Wait for It', 'Plant it or keep it safe? The weather decides!', 'You need: coins, dice and paper', A + 'miss-coin.png'],
+  ['the-pond', 'The Pond', 'Twelve fish. One pond. Can we make it last?', 'You need: twelve counters for fish', A + 'miss-coin.png'],
+  ['dragon-hunt', 'Dragon Hunt', 'Hunt the dragon together, or pick berries alone?', 'You need: a knight and a pawn each, one die, coins', A + 'debt-dragon.png'],
+  ['the-sharing-pot', 'The Sharing Pot', 'Feed the pot and watch it grow. Who will share?', 'You need: coins', A + 'miss-coin.png'],
+  ['market-day', 'Market Day', 'Swap, bargain and bluff. The market is open!', 'You need: a deck of playing cards', A + 'mrs-spending.png'],
+  ['the-auction-house', 'The Auction House', 'Going once, going twice… how much will you bid?', 'You need: playing cards, coins and one die', A + 'mrs-spending.png'],
+  ['the-fair-slice', 'The Fair Slice', 'You slice the coins. Will they say deal?', 'You need: coins', A + 'miss-coin.png'],
+  ['friend-or-dragon', 'Friend or Dragon', 'Friend or dragon? You only win together.', 'You need: a red and a black card each, one die, coins', A + 'debt-dragon.png'],
+];
+const q = new URLSearchParams(location.search); let i = Math.max(0, GAMES.findIndex(g => g[0] === q.get('game')));
+if (q.has('still')) document.body.classList.add('still');
+function show() { const g = GAMES[i]; const t = document.getElementById('title'); t.textContent = g[1]; t.className = g[1].length > 15 ? 'long' : '';
+  document.getElementById('hook').textContent = g[2]; document.getElementById('need').textContent = g[3]; document.getElementById('hero').src = g[4];
+  document.getElementById('pic').href = g[0] + '.png'; document.title = 'Today we play ' + g[1] + '! | Budgetland Table Games'; history.replaceState(null, '', '?game=' + g[0] + (q.has('still') ? '&still' : '')); }
+const go = (d) => { i = (i + d + GAMES.length) % GAMES.length; show(); };
+document.getElementById('prev').onclick = () => go(-1); document.getElementById('next').onclick = () => go(1);
+document.getElementById('full').onclick = () => document.documentElement.requestFullscreen && document.documentElement.requestFullscreen();
+addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') go(1); if (e.key === 'ArrowLeft') go(-1); if (e.key === 'f') document.getElementById('full').click(); });
+// falling coins, placed by a fixed pattern so every screen looks the same
+const coins = document.getElementById('coins'); const X = [90, 330, 560, 820, 1010, 1290, 1520, 1760, 200, 700, 1150, 1640];
+X.forEach((x, k) => { const c = document.createElement('span'); c.className = 'coin'; c.style.left = 'calc(' + x + ' * var(--u))'; c.style.animationDuration = (6 + (k * 7 % 5)) + 's'; c.style.animationDelay = (-(k * 1.3) % 9) + 's'; if (k % 3 === 0) c.style.transform = 'scale(.7)'; coins.append(c); });
+show();
+document.body.classList.add('fresh'); setTimeout(() => document.body.classList.remove('fresh'), 6000);
+addEventListener('mousemove', () => { document.body.classList.add('fresh'); clearTimeout(window.__t); window.__t = setTimeout(() => document.body.classList.remove('fresh'), 3000); });
+</script>
+</body></html>
